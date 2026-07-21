@@ -17,8 +17,8 @@ library(patchwork)
 # 1. CONFIGURATION
 # -----------------------------------------------------------------------------
 
-INPUT_FILE <- "./coupled_qx_fast_splitS_bishop_linear_sin0.246_sout0.372.csv"
-OUTPUT_PDF <- "./moth_cline_sigmoid_best.pdf"
+INPUT_FILE <- "./coupled_qx_fast_splitS_asym_step_sin0.246_sout0.372.csv"
+OUTPUT_PDF <- "./moth_cline_asym_best.pdf"
 
 # --- PATCH BOUNDARY (b) ---
 # We use the absolute value to fold the symmetric selection patch
