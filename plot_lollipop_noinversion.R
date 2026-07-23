@@ -1,5 +1,5 @@
 # ==============================================================================
-# IMPROVED FIGURE 3 - BEST-FIT CLINE + TAIL LOG PANELS + LOLLIPOPS (INSULARIA)
+# IMPROVED FIGURE 3 - BEST-FIT CLINE + TAIL LOG PANELS + LOLLIPOPS (Typica)
 # ==============================================================================
 # 5-panel composite figure (Folded Distance Orientation):
 #   Top:        Main Cline plot (folded, 0 to Max Data Distance) plotting 1-p
@@ -17,12 +17,12 @@ library(patchwork)
 # 1. CONFIGURATION
 # -----------------------------------------------------------------------------
 
-INPUT_FILE <- "./coupled_qx_fast_splitS_asym_step_sin0.246_sout0.372.csv"
-OUTPUT_PDF <- "./moth_cline_asym_best.pdf"
+INPUT_FILE <- "./coupled_qx_fast_splitS_bishop_linear_sin0.246_sout0.372.csv"
+OUTPUT_PDF <- "./moth_cline_sigmoid_best.pdf"
 
 # --- PATCH BOUNDARY (b) ---
 # We use the absolute value to fold the symmetric selection patch
-PATCH_B_VAL <- 137
+PATCH_B_VAL <- 134.9
 
 # --- MAX DISTANCE BEYOND PATCH ---
 # How far past the patch boundary (b) to extend the plot.
@@ -51,14 +51,14 @@ if (!file.exists(INPUT_FILE)) {
 }
 data <- read_csv(INPUT_FILE, show_col_types = FALSE)
 
-# Flip selection sign for Insularia (Negative inside patch, Positive outside)
+# Flip selection sign for Typica (Negative inside patch, Positive outside)
 data$selection_coeff <- -data$selection_coeff 
 
 df_fits <- data %>% filter(!is.na(p_alt_fit))
 df_obs  <- data %>% filter(!is.na(p_observed))
 
 # Fold space (|x|) and apply safe clipping for log scales
-# Convert from Carbonaria (p) to Insularia (q = 1 - p)
+# Convert from Carbonaria (p) to Typica (q = 1 - p)
 df_fits <- df_fits %>%
   mutate(
     r_dist      = abs(x),
@@ -75,7 +75,7 @@ df_obs$n_samples <- if (is.na(n_col)) 100 else df_obs[[n_col]]
 k_col <- intersect(names(df_obs), c("observed_count", "k_observed", "K", "k", "count"))[1]
 df_obs$k_observed <- if (is.na(k_col)) round(df_obs$p_observed * df_obs$n_samples) else df_obs[[k_col]]
 
-# Convert observed to Insularia frequency 
+# Convert observed to Typica frequency 
 df_obs <- df_obs %>%
   mutate(
     r_dist     = abs(x),
@@ -120,7 +120,7 @@ p_main <- ggplot() +
   geom_line(data = df_fits_half, aes(x = r_dist, y = q_alt, color = LABEL_SSS), linetype = "solid", linewidth = 2) +
   geom_point(data = df_obs_half, aes(x = r_dist, y = q_obs, size = n_samples, fill = LABEL_OBSERVED), shape = 21, color = "white", stroke = 0.8) +
   scale_y_continuous(
-    name = "Insularia Frequency", limits = c(0, 1),
+    name = "Typica Frequency", limits = c(0, 1),
     sec.axis = sec_axis(~ . * (2 * global_s_max) - global_s_max, name = "Selection Coefficient")
   ) +
   scale_x_continuous(name = "Distance from Leeds (km)", limits = c(0, MAX_X_DIST)) +
@@ -151,7 +151,7 @@ p_int_log <- ggplot() +
   geom_line(data = df_int_fits, aes(x = r_dist, y = q_null_safe), color = COLOR_NULL, linetype = "solid", linewidth = 1) +
   geom_line(data = df_int_fits, aes(x = r_dist, y = q_alt_safe), color = COLOR_SSS, linewidth = 1.2) +
   geom_point(data = df_int_obs, aes(x = r_dist, y = q_obs_safe), shape = 21, fill = COLOR_OBS, size = 2) +
-  scale_y_log10(name = "Insularia Frequency (Log Scale)", limits = c(1e-4, 1)) +
+  scale_y_log10(name = "Typica Frequency (Log Scale)", limits = c(1e-4, 1)) +
   scale_x_continuous(limits = c(0, PATCH_B_VAL)) +
   labs(title = paste("Industrial region  (|x| \u2264", PATCH_B_VAL, ")")) +
   theme_minimal(base_size = FONT_SIZE_BASE) +
@@ -178,7 +178,7 @@ p_ext_log <- ggplot() +
   geom_line(data = df_ext_fits, aes(x = r_dist, y = q_alt_safe), color = COLOR_SSS, linewidth = 1.2) +
   geom_point(data = df_ext_obs, aes(x = r_dist, y = q_obs_safe), shape = 21, fill = COLOR_OBS, size = 2) +
   # CHANGED: Adjusted limits to c(0.1, 1) to perfectly frame the rural dataset
-  scale_y_log10(name = "Insularia Frequency (Log Scale)", limits = c(0.3, 1)) +
+  scale_y_log10(name = "Typica Frequency (Log Scale)", limits = c(0.3, 1)) +
   scale_x_continuous(limits = c(PATCH_B_VAL, MAX_X_DIST)) +
   labs(title = paste("Rural region  (|x| >", PATCH_B_VAL, ")")) +
   theme_minimal(base_size = FONT_SIZE_BASE) +

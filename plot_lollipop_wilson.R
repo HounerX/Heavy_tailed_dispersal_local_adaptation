@@ -1,5 +1,5 @@
 # ==============================================================================
-# IMPROVED FIGURE 3 - BEST-FIT CLINE + TAIL LOG PANELS + LOLLIPOPS (INSULARIA)
+# IMPROVED FIGURE 3 - BEST-FIT CLINE + TAIL LOG PANELS + LOLLIPOPS (Typica)
 # ==============================================================================
 # 5-panel composite figure (Folded Distance Orientation):
 #   Top:        Main Cline plot (folded, 0 to Max Data Distance) plotting 1-p
@@ -23,7 +23,7 @@ OUTPUT_PDF <- "./moth_cline_sigmoid_best_wilson.pdf"
 
 # --- PATCH BOUNDARY (b) ---
 # We use the absolute value to fold the symmetric selection patch
-PATCH_B_VAL <- 137
+PATCH_B_VAL <- 137.1
 
 # --- MAX DISTANCE BEYOND PATCH ---
 # How far past the patch boundary (b) to extend the plot.
@@ -52,14 +52,14 @@ if (!file.exists(INPUT_FILE)) {
 }
 data <- read_csv(INPUT_FILE, show_col_types = FALSE)
 
-# Flip selection sign for Insularia (Negative inside patch, Positive outside)
+# Flip selection sign for Typica (Negative inside patch, Positive outside)
 data$selection_coeff <- -data$selection_coeff 
 
 df_fits <- data %>% filter(!is.na(p_alt_fit))
 df_obs  <- data %>% filter(!is.na(p_observed))
 
 # Fold space (|x|) and apply safe clipping for log scales
-# Convert from Carbonaria (p) to Insularia (q = 1 - p)
+# Convert from Carbonaria (p) to Typica (q = 1 - p)
 df_fits <- df_fits %>%
   mutate(
     r_dist      = abs(x),
@@ -76,7 +76,7 @@ df_obs$n_samples <- if (is.na(n_col)) 100 else df_obs[[n_col]]
 k_col <- intersect(names(df_obs), c("observed_count", "k_observed", "K", "k", "count"))[1]
 df_obs$k_observed <- if (is.na(k_col)) round(df_obs$p_observed * df_obs$n_samples) else df_obs[[k_col]]
 
-# Convert observed to Insularia frequency and add Wilson score intervals
+# Convert observed to Typica frequency and add Wilson score intervals
 #df_obs <- df_obs %>%
  # mutate(
   #  r_dist       = abs(x),
@@ -101,12 +101,12 @@ df_obs <- df_obs %>%
     q_obs        = 1 - p_observed,
     q_obs_safe   = pmax(q_obs, 1e-4),
     
-    # Get the raw count of Insularia to feed into the interval function
-    k_insularia  = round(q_obs * n_samples),
+    # Get the raw count of Typica to feed into the interval function
+    k_Typica  = round(q_obs * n_samples),
     
     # Calculate intervals using the binom package
-    q_lower      = binom.confint(k_insularia, n_samples, conf.level = 0.95, methods = "wilson")$lower,
-    q_upper      = binom.confint(k_insularia, n_samples, conf.level = 0.95, methods = "wilson")$upper,
+    q_lower      = binom.confint(k_Typica, n_samples, conf.level = 0.95, methods = "wilson")$lower,
+    q_upper      = binom.confint(k_Typica, n_samples, conf.level = 0.95, methods = "wilson")$upper,
     
     # Apply safe bounds to prevent log-scale failures for pure 0s
     q_lower_safe = pmax(q_lower, 1e-4),
@@ -154,7 +154,7 @@ p_main <- ggplot() +
   
   geom_point(data = df_obs_half, aes(x = r_dist, y = q_obs, size = n_samples, fill = LABEL_OBSERVED), shape = 21, color = "white", stroke = 0.8) +
   scale_y_continuous(
-    name = "Insularia Frequency", limits = c(0, 1),
+    name = "Typica Frequency", limits = c(0, 1),
     sec.axis = sec_axis(~ . * (2 * global_s_max) - global_s_max, name = "Selection Coefficient")
   ) +
   scale_x_continuous(name = "Distance from Leeds (km)", limits = c(0, MAX_X_DIST)) +
@@ -189,7 +189,7 @@ p_int_log <- ggplot() +
   geom_errorbar(data = df_int_obs, aes(x = r_dist, ymin = q_lower_safe, ymax = q_upper_safe), width = 0, color = "black", alpha = 0.5) +
   
   geom_point(data = df_int_obs, aes(x = r_dist, y = q_obs_safe), shape = 21, fill = COLOR_OBS, size = 2) +
-  scale_y_log10(name = "Insularia Frequency (Log Scale)", limits = c(1e-4, 1)) +
+  scale_y_log10(name = "Typica Frequency (Log Scale)", limits = c(1e-4, 1)) +
   scale_x_continuous(limits = c(0, PATCH_B_VAL)) +
   labs(title = paste("Industrial region  (|x| \u2264", PATCH_B_VAL, ")")) +
   theme_minimal(base_size = FONT_SIZE_BASE) +
@@ -220,7 +220,7 @@ p_ext_log <- ggplot() +
   
   geom_point(data = df_ext_obs, aes(x = r_dist, y = q_obs_safe), shape = 21, fill = COLOR_OBS, size = 2) +
   # ADDED: oob = squish to prevent ggplot from dropping error bars that dip below 0.3
-  scale_y_log10(name = "Insularia Frequency (Log Scale)", limits = c(0.3, 1), oob = squish) +
+  scale_y_log10(name = "Typica Frequency (Log Scale)", limits = c(0.3, 1), oob = squish) +
   scale_x_continuous(limits = c(PATCH_B_VAL, MAX_X_DIST)) +
   labs(title = paste("Rural region  (|x| >", PATCH_B_VAL, ")")) +
   theme_minimal(base_size = FONT_SIZE_BASE) +
