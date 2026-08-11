@@ -23,7 +23,7 @@ OUTPUT_PDF <- "./moth_cline_sigmoid_best_wilson.pdf"
 
 # --- PATCH BOUNDARY (b) ---
 # We use the absolute value to fold the symmetric selection patch
-PATCH_B_VAL <- 137.1
+PATCH_B_VAL <- 134.9
 
 # --- MAX DISTANCE BEYOND PATCH ---
 # How far past the patch boundary (b) to extend the plot.
@@ -40,7 +40,7 @@ COLOR_OBS       <- "black"
 
 LABEL_SSS       <- "SSS model"
 LABEL_NULL      <- "Null model"
-LABEL_SELECTION <- "Selection gradient"
+LABEL_SELECTION <- "Selection landscape"
 LABEL_OBSERVED  <- "Observed data"
 
 # -----------------------------------------------------------------------------

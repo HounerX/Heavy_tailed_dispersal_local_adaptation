@@ -1,13 +1,4 @@
-# ==============================================================================
-# GPD PROXY SOURCE-DESTINATION IMPLEMENTATION - MULTIRESPONSE
-# - Replaces empirical kernel tail with a fitted GPD approximation
-# - Derives GPD scale and shape via local derivative matching at gamma_b
-# - Implements natural non-inverted cline: p(x) peaks at x=0 (adapted to patch)
-# - Solves the SSS approximation for the true spatial layout
-# - Integrated physical dashing and sigmoid/dominant evaluation logic
-# - General selection uses the local diffusion (normal-cline) equilibrium as the donor profile
-# - Includes automatic Normal theory line (c=2) in the multiresponse plots
-# ==============================================================================
+# GPD proxy SSS approximation
 
 library(ggplot2)
 library(dplyr)
@@ -26,16 +17,24 @@ if (!identical(SOLVER_TYPE, "sss_approx")) {
 }
 
 # Options: "asym_step", "sigmoid"
-SELECTION_TYPE <- "asym_step"
-SIGMOID_K <- 0.38  #0.38 for s1 and s2=0.1 #0.76 for s1 and s2=0.05; the k depends
+SELECTION_TYPE <- "sigmoid"
 
-b_seq <- c(1:20)
+# Used only when SELECTION_TYPE is "asym_step".
+# Options: "hard_donor", "local_cline"
+STEP_DONOR_MODE <- "local_cline"
+if (!STEP_DONOR_MODE %in% c("hard_donor", "local_cline")) {
+  stop("STEP_DONOR_MODE must be either 'hard_donor' or 'local_cline'.")
+}
+
+SIGMOID_K <- 0.38 
+
+b_seq <- c(0:20)
 profile_bs <- c(6,20)
 
 zoom_in=FALSE
 
-s1 <- 0.05
-s2 <- 0.05
+s1 <- 0.1
+s2 <- 0.1
 
 DOMINANCE_MODE <- "dominant"
 if (!DOMINANCE_MODE %in% c("additive", "dominant")) {
@@ -53,7 +52,7 @@ if (!KERNEL %in% c("dexp", "dweibull")) {
 }
 kernel_prefix <- ifelse(KERNEL == "dweibull", "dweibull", "dexp")
 kernel_label  <- ifelse(KERNEL == "dweibull", "Weibull", "Stretched exponential")
-CENTER_ZOOM_MIN_2B <- 30
+CENTER_ZOOM_MIN_2B <- 20
 
 fatness_vals  <- c(0.2,0.3)
 fatness_codes <- c("c0.2","c0.3")
@@ -61,7 +60,7 @@ fatness_codes <- c("c0.2","c0.3")
 S_INNER <- s1
 S_OUTER <- s2
 
-# --- PLOT OUTPUT DIMENSIONS (in inches) ---
+# Plot dimensions (inches)
 PLOT_4PANEL_WIDTH  <- 11
 PLOT_4PANEL_HEIGHT <- 8
 
@@ -69,15 +68,15 @@ PLOT_4PANEL_HEIGHT <- 8
 # ==============================================================================
 # 1. MATH HELPERS & SSS SOLVER
 # ==============================================================================
-domain_bound <- 200
-dx <- 0.05
+domain_bound <- 250
+dx <- 0.2
 
 NORMAL_CODE <- "c2"
 NORMAL_CVAL <- 2
 
 parse_c_from_code <- function(code) as.numeric(sub("^c", "", code))
 
-# Keep the original full legend labels for dispersal categories
+# Legend labels
 fatness_label_from_code <- function(code) {
   if (code == NORMAL_CODE) {
     "Normal"
@@ -187,7 +186,7 @@ make_gpd_positive_kernel <- function(c_param, alpha_val, gamma_b, m_tail, dx, N,
   dist_vec <- (0:(N - 1)) * dx
   k_pos <- rep(0, N)
   
-  # 1. Match local decay rate to find GPD Scale
+  # Match the GPD scale at the cutoff.
   if (kernel_type == "dweibull") {
     lambda <- abs((c_param - 1) / gamma_b - (c_param / alpha_val) * (gamma_b / alpha_val)^(c_param - 1))
   } else {
@@ -196,7 +195,7 @@ make_gpd_positive_kernel <- function(c_param, alpha_val, gamma_b, m_tail, dx, N,
   
   scale_param <- 1.0 / lambda
   
-  # 2. Estimate GPD Shape
+  # Match the GPD shape.
   shape_param <- 1.0 - c_param
   
   for (i in 1:N) {
@@ -210,7 +209,6 @@ make_gpd_positive_kernel <- function(c_param, alpha_val, gamma_b, m_tail, dx, N,
       y_left <- eff_left - gamma_b
       y_right <- eff_right - gamma_b
       
-      # GPD CDF Integration
       gpd_cdf <- function(y) {
         if (abs(shape_param) < 1e-6) {
           1 - exp(-y / scale_param)
@@ -225,6 +223,62 @@ make_gpd_positive_kernel <- function(c_param, alpha_val, gamma_b, m_tail, dx, N,
   }
   list(k_pos = k_pos, dist_vec = dist_vec, grid_mass = 2 * sum(k_pos), scale = scale_param, shape = shape_param)
 }
+
+gpd_survival_excess <- function(z, scale_param, shape_param) {
+  z <- pmax(z, 0)
+  
+  if (abs(shape_param) < 1e-6) {
+    return(exp(-z / scale_param))
+  }
+  
+  base <- 1 + shape_param * z / scale_param
+  ans <- numeric(length(z))
+  valid <- base > 0
+  ans[valid] <- base[valid]^(-1 / shape_param)
+  ans
+}
+
+gpd_patch_influx_closed <- function(grid_x, b_val, gamma_b, m_tail,
+                                    scale_param, shape_param) {
+  # Closed-form GPD influx from a hard donor.
+  if (
+    b_val <= 0 ||
+    !is.finite(gamma_b) ||
+    !is.finite(m_tail) ||
+    m_tail <= 1e-12
+  ) {
+    return(rep(0, length(grid_x)))
+  }
+  
+  Lx <- pmin(b_val, grid_x - gamma_b)
+  Rx <- pmax(-b_val, grid_x + gamma_b)
+  
+  left_term <- numeric(length(grid_x))
+  use_left <- Lx >= -b_val
+  if (any(use_left)) {
+    z_near <- pmax(0, grid_x[use_left] - Lx[use_left] - gamma_b)
+    z_far  <- pmax(0, grid_x[use_left] + b_val - gamma_b)
+    left_term[use_left] <- (m_tail / 2) * (
+      gpd_survival_excess(z_near, scale_param, shape_param) -
+        gpd_survival_excess(z_far, scale_param, shape_param)
+    )
+  }
+  
+  right_term <- numeric(length(grid_x))
+  use_right <- Rx <= b_val
+  if (any(use_right)) {
+    z_near <- pmax(0, Rx[use_right] - grid_x[use_right] - gamma_b)
+    z_far  <- pmax(0, b_val - grid_x[use_right] - gamma_b)
+    right_term[use_right] <- (m_tail / 2) * (
+      gpd_survival_excess(z_near, scale_param, shape_param) -
+        gpd_survival_excess(z_far, scale_param, shape_param)
+    )
+  }
+  
+  pmax(left_term + right_term, 0)
+}
+
+
 
 compute_proxy_tail_moments <- function(kernel_info) {
   proxy_grid_mass <- kernel_info$grid_mass
@@ -251,9 +305,7 @@ fft_conv_real <- function(source_vec, kernel_fft, L_pad) {
   Re(conv[1:length(source_vec)])
 }
 
-# ------------------------------------------------------------------------------
-# EXACTLY COPIED CORE LOCAL SOLVERS
-# ------------------------------------------------------------------------------
+# Local solvers
 solve_pde_iterative_core <- function(sigma_star_sq, s_in, s_out, Influx_vec, ml_val,
                                      grid_x, b_val, selection_type,
                                      start_full = NULL) {
@@ -304,9 +356,7 @@ solve_pde_iterative_core <- function(sigma_star_sq, s_in, s_out, Influx_vec, ml_
 compute_source_profiles <- function(grid_x, s_in, s_out, b_val, sel_type, sigma_star_sq) {
   s_vec <- get_selection_vec(grid_x, s_in, s_out, b_val, sel_type)
   
-  # Local diffusion (normal-cline) donor w_*(x): solve the equilibrium
-  # obtained by retaining only the short-distance diffusion term and selection.
-  # Equivalently, set the long-distance influx and tail mass to zero.
+  # Local diffusion-selection cline used as the donor profile.
   w_P <- solve_pde_iterative_core(
     sigma_star_sq  = sigma_star_sq,
     s_in           = s_in,
@@ -326,7 +376,7 @@ solve_pde_sss_approx <- function(sigma_star_sq, m_tail, ell_tail_sq,
                                  s_in, s_out, grid_x, b_val, sel_type,
                                  J_base_vec, source_profiles = NULL) {
   
-  if (sel_type == "asym_step") {
+  if (sel_type == "asym_step" && STEP_DONOR_MODE == "hard_donor") {
     return(
       solve_pde_iterative_core(
         sigma_star_sq  = sigma_star_sq,
@@ -439,11 +489,11 @@ profiles_sim  <- NULL
 sim_data <- NULL
 fatness_files <- unique(fatness_codes)
 
-cat(sprintf("Starting Optimization... Mode: %s | Solver: %s | Dominance: %s\n", SELECTION_TYPE, SOLVER_TYPE, DOMINANCE_MODE))
-cat("Orientation: p(x) is the dominant patch allele; simulation values are read directly, not inverted.\n")
-cat("Donor profile: local diffusion (normal-cline) equilibrium w_*(x), solved with m_tail=0.\n")
-cat(sprintf("Dominant reaction form: %s\n", DOMINANT_REACTION_FORM))
-cat("SSS solve path: sigmoid uses residual system q - ell_tail_sq*q'' = p - w_*; asym_step keeps the direct source-destination shortcut.\n")
+donor_mode_used <- if (SELECTION_TYPE == "asym_step") STEP_DONOR_MODE else "local_cline"
+cat(sprintf(
+  "Starting computation: selection=%s | donor=%s | dominance=%s\n",
+  SELECTION_TYPE, donor_mode_used, DOMINANCE_MODE
+))
 
 if (SELECTION_TYPE == "asym_step") {
   cat(sprintf("Asymmetric Params: s1 (in)=%s, s2 (out)=%s\n", s1, s2))
@@ -486,6 +536,7 @@ for (i in seq_along(fatness_vals)) {
     L_pad <- fft_info$L_pad
   }
   
+
   cat(sprintf("  [%s] alpha=%.6g gamma=%.6g m_tail=%.6g sigma_star_sq=%.6g\n", c_str, alpha_val, gamma_b, m_l, sigma_star_sq_val))
   if (SOLVER_TYPE == "sss_approx") {
     cat(sprintf("  [%s] GPD Params: scale=%.6g shape=%.6g\n", c_str, kernel_info$scale, kernel_info$shape))
@@ -496,8 +547,22 @@ for (i in seq_along(fatness_vals)) {
     cat(sprintf("    -> Solving for patch size b = %d ...\n", b_param))
     
     if (SOLVER_TYPE == "sss_approx") {
-      source_profiles <- compute_source_profiles(xs, S_INNER, S_OUTER, b_param, SELECTION_TYPE, sigma_star_sq_val)
-      J_base_vec <- fft_conv_real(source_profiles$w_P, kernel_fft_obj, L_pad)
+      if (SELECTION_TYPE == "asym_step" && STEP_DONOR_MODE == "hard_donor") {
+        source_profiles <- NULL
+        J_base_vec <- gpd_patch_influx_closed(
+          grid_x = xs,
+          b_val = b_param,
+          gamma_b = gamma_b,
+          m_tail = m_l,
+          scale_param = kernel_info$scale,
+          shape_param = kernel_info$shape
+        )
+      } else {
+        source_profiles <- compute_source_profiles(
+          xs, S_INNER, S_OUTER, b_param, SELECTION_TYPE, sigma_star_sq_val
+        )
+        J_base_vec <- fft_conv_real(source_profiles$w_P, kernel_fft_obj, L_pad)
+      }
       
       sol_final <- solve_pde_sss_approx(
         sigma_star_sq = sigma_star_sq_val,
@@ -583,7 +648,7 @@ if (is.null(profiles_sim))     profiles_sim     <- data.frame()
 
 
 # ============================================================================== 
-# 4. 4-PANEL PLOT ONLY
+# 4. FOUR-PANEL PLOT
 # ============================================================================== 
 
 out_dir <- "Theory_figures/"
@@ -640,9 +705,26 @@ scales_4p <- list(
   scale_linewidth_manual(values = lw_map, breaks = model_levels, limits = model_levels, guide = "none"),
   scale_alpha_manual(values = al_map, breaks = model_levels, limits = model_levels, guide = "none"),
   guides(
-    linetype = guide_legend(order = 1, override.aes = list(alpha = 1, color = "black")),
-    color = guide_legend(order = 2, override.aes = list(alpha = 1, linetype = "solid", linewidth = 1.2)),
-    linewidth = "none", alpha = "none"
+    linetype = guide_legend(
+      order = 1,
+      keywidth = grid::unit(1.0, "lines"),
+      keyheight = grid::unit(0.6, "lines"),
+      override.aes = list(
+        color = "black",
+        alpha = 1,
+        linewidth = c(1, 2)
+      )
+    ),
+    color = guide_legend(
+      order = 2,
+      override.aes = list(
+        alpha = 1,
+        linetype = "solid",
+        linewidth = 1.2
+      )
+    ),
+    linewidth = "none",
+    alpha = "none"
   )
 )
 
@@ -706,19 +788,19 @@ g4 <- make_profile_panel(profiles_all %>% filter(fatness %in% PROFILE_CODES), pr
 zoom_inset <- make_center_zoom_panel(df_center) + theme(plot.background = element_rect(fill = alpha("white", 0.96), color = "black", linewidth = 0.4), panel.background = element_rect(fill = "white"), plot.margin = margin(5, 5, 5, 5))
 
 if(zoom_in==TRUE){
-g1 <- g1 + patchwork::inset_element(zoom_inset, left = 0.35, bottom = 0.04, right = 0.98, top = 0.55, align_to = "panel")
+  g1 <- g1 + patchwork::inset_element(zoom_inset, left = 0.35, bottom = 0.04, right = 0.98, top = 0.55, align_to = "panel")
 }
 
 g2 <- g2 + theme(
   legend.position = c(1.1, 0.95),
   legend.justification = c(1, 1),
-  legend.box = "horizontal",                 # Arranges the legends side by side
+  legend.box = "horizontal",
   legend.title = element_text(size = 12, face = "bold"),
   legend.text = element_text(size = 10),
   legend.key.width = grid::unit(1.2, "lines"),
   legend.key.height = grid::unit(1.0, "lines"),
   legend.spacing.y = grid::unit(0.1, "cm"), 
-  legend.spacing.x = grid::unit(0.5, "cm"),  # Adds a gap between the two keys
+  legend.spacing.x = grid::unit(0.5, "cm"),
   legend.margin = margin(4, 5, 4, 5), 
   legend.background = element_rect(fill = alpha("white", 0.85), color = NA)
 )
@@ -729,7 +811,7 @@ kernel_tag <- ifelse(KERNEL == "dexp", "dexp", "wei")
 sel_tag <- ifelse(SELECTION_TYPE == "asym_step", "step", "sig")
 dom_tag <- ifelse(DOMINANCE_MODE == "additive", "add", "dom")
 s_tag <- paste0("s1_", s1, "_s2_", s2)
-outfile <- file.path(out_dir, paste0("fig1_4panel_", kernel_tag, "_", sel_tag, "_", s_tag, "_", dom_tag, ".pdf"))
+outfile <- file.path(out_dir, paste0("fig1_4panel_", kernel_tag, "_", sel_tag, "_", s_tag, "_", dom_tag,"_",STEP_DONOR_MODE, ".pdf"))
 
 print(combined_plot)
 ggsave(outfile, combined_plot, width = PLOT_4PANEL_WIDTH, height = PLOT_4PANEL_HEIGHT, device = cairo_pdf)

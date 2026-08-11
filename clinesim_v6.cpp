@@ -434,7 +434,8 @@ void show_help()
 "  -dominant      Use dominant patch-allele update: p + s p(1-p)^2\n"
 "  -Ne INT        Effective population size (-1 => deterministic)\n"
 "  -b INT         Boundary / zero-crossing parameter for vshape/sigmoid (default: 10)\n"
-"  -gens INT      Number of generations (default: 10000)\n"
+"  -gens INT|auto Number of generations (default: 10000).\n"
+"                 Use auto to stop when max |p(t+1)-p(t)| <= 0.001.\n"
 "  -o STRING      Output filename prefix (default: output)\n"
 "  -seed INT      RNG seed (default: 88)\n";
 }
@@ -452,6 +453,8 @@ int main(int argc, char* argv[])
     int     Ne                    = 10000;
     int     boundary              = 10;
     int     generations           = 10000;
+    bool    auto_generations      = false;
+    const double equilibrium_eps  = 0.001;
     string  out_prefix            = "output";
     int     seed                  = 88;
     string  kernel_arg            = "dexp";
@@ -505,7 +508,15 @@ int main(int argc, char* argv[])
         }
         else if (arg == "-Ne"       && i + 1 < argc) Ne           = stoi(argv[++i]);
         else if (arg == "-b"        && i + 1 < argc) boundary     = stoi(argv[++i]);
-        else if (arg == "-gens"     && i + 1 < argc) generations  = stoi(argv[++i]);
+        else if (arg == "-gens"     && i + 1 < argc) {
+            string gens_arg = argv[++i];
+            if (gens_arg == "auto") {
+                auto_generations = true;
+            } else {
+                generations = stoi(gens_arg);
+                auto_generations = false;
+            }
+        }
         else if (arg == "-o"        && i + 1 < argc) out_prefix   = argv[++i];
         else if (arg == "-seed"     && i + 1 < argc) seed         = stoi(argv[++i]);
         else {
@@ -655,8 +666,26 @@ int main(int argc, char* argv[])
 
     cout << "Selection update: " << (dominant_flag ? "dominant" : "additive") << "\n";
 
-    for (int g = 0; g < generations; ++g)
+    if (auto_generations) {
+        cout << "Generation mode: auto; equilibrium tolerance = "
+             << equilibrium_eps << "\n";
+
+        if (Ne != -1) {
+            cout << "[WARNING] -gens auto with finite Ne includes stochastic drift. "
+                 << "For deterministic equilibrium use -Ne -1.\n";
+        }
+    }
+
+    long long g = 0;
+
+    while (auto_generations || g < generations)
     {
+        VectorXd previous_pop;
+
+        if (auto_generations) {
+            previous_pop = pop;
+        }
+
         // Selection
         for (int i = 0; i < demes; ++i)
         {
@@ -710,8 +739,23 @@ int main(int argc, char* argv[])
             pop[i] = std::min(1.0, std::max(0.0, pop[i]));
         }
 
-        if ((g + 1) % 100 == 0) {
-            cout << "Generation " << (g + 1) << " completed\r" << flush;
+        ++g;
+
+        if (g % 100 == 0) {
+            cout << "Generation " << g << " completed\r" << flush;
+        }
+
+        if (auto_generations)
+        {
+            double max_error = (pop - previous_pop).cwiseAbs().maxCoeff();
+
+            if (max_error <= equilibrium_eps)
+            {
+                cout << "\nEquilibrium reached at generation " << g
+                     << " (max error = " << max_error
+                     << " <= " << equilibrium_eps << ").\n";
+                break;
+            }
         }
     }
 
