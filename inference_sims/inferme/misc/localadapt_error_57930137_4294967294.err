@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/project/jnovembre/sherif/local_adaptation/localadaptation_finalruns_sept/inferme/run_mutliple_file_inference_6_5_fixed.py", line 3137, in <module>
+    validate_inputs_and_print_header()
+  File "/project/jnovembre/sherif/local_adaptation/localadaptation_finalruns_sept/inferme/run_mutliple_file_inference_6_5_fixed.py", line 300, in validate_inputs_and_print_header
+    raise FileNotFoundError(f"Cannot find target file {i}: {meta['csv_file']}")
+FileNotFoundError: Cannot find target file 1: ./additive_step/thecline_dexp_c0.2_1_b40_patch_s1_0.100_s2_-0.100_cline.csv

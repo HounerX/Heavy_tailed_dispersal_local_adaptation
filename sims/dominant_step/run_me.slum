@@ -1,0 +1,25 @@
+#!/bin/bash
+#SBATCH --job-name=localadapt
+#SBATCH --output=misc/localadapt_output_%A_%a.out
+#SBATCH --error=misc/localadapt_error_%A_%a.err
+#SBATCH --time=35:00:00  # 60 mins
+#SBATCH --account=pi-jnovembre
+#SBATCH --partition=jnovembre
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=16G
+
+module load gcc
+
+g++ -o3 clinesim_v7.cpp -I Eigen/ -o clinesim_v7
+
+
+
+
+
+
+bash run_batch_dominantstep
+
+
+
+
+

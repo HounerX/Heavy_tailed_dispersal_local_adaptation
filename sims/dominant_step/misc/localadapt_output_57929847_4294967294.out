@@ -1,0 +1,61 @@
+Running patch mode with dexp kernel.
+Patch-allele convention: p is favored in the patch.
+Selection: s1=0.05, s2=-0.05
+Selection update: dominant
+Generation mode: auto; equilibrium tolerance = 1e-09
+Generation 100 completedGeneration 200 completed
+Equilibrium reached at generation 250 (max error = 9.97514e-10 <= 1e-09).
+
+Simulation completed. Results saved to thecline_dexp_c0.2_1_b0_patch_s1_0.050_s2_-0.050_cline.csv
+Completed run with boundary=0, c=0.2, s=0.05
+Running patch mode with dexp kernel.
+Patch-allele convention: p is favored in the patch.
+Selection: s1=0.05, s2=-0.05
+Selection update: dominant
+Generation mode: auto; equilibrium tolerance = 1e-09
+Generation 100 completedGeneration 200 completed
+Equilibrium reached at generation 242 (max error = 9.62186e-10 <= 1e-09).
+
+Simulation completed. Results saved to thecline_dexp_c0.3_1_b0_patch_s1_0.050_s2_-0.050_cline.csv
+Completed run with boundary=0, c=0.3, s=0.05
+Running patch mode with dexp kernel.
+Patch-allele convention: p is favored in the patch.
+Selection: s1=0.05, s2=-0.05
+Selection update: dominant
+Generation mode: auto; equilibrium tolerance = 1e-09
+Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completedGeneration 2300 completedGeneration 2400 completedGeneration 2500 completedGeneration 2600 completedGeneration 2700 completedGeneration 2800 completedGeneration 2900 completedGeneration 3000 completedGeneration 3100 completedGeneration 3200 completedGeneration 3300 completedGeneration 3400 completedGeneration 3500 completed
+Equilibrium reached at generation 3551 (max error = 9.97495e-10 <= 1e-09).
+
+Simulation completed. Results saved to thecline_dexp_c0.2_1_b1_patch_s1_0.050_s2_-0.050_cline.csv
+Completed run with boundary=1, c=0.2, s=0.05
+Running patch mode with dexp kernel.
+Patch-allele convention: p is favored in the patch.
+Selection: s1=0.05, s2=-0.05
+Selection update: dominant
+Generation mode: auto; equilibrium tolerance = 1e-09
+Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completed
+Equilibrium reached at generation 784 (max error = 9.91092e-10 <= 1e-09).
+
+Simulation completed. Results saved to thecline_dexp_c0.3_1_b1_patch_s1_0.050_s2_-0.050_cline.csv
+Completed run with boundary=1, c=0.3, s=0.05
+Running patch mode with dexp kernel.
+Patch-allele convention: p is favored in the patch.
+Selection: s1=0.05, s2=-0.05
+Selection update: dominant
+Generation mode: auto; equilibrium tolerance = 1e-09
+Generation 100 completedGeneration 200 completed
+Equilibrium reached at generation 237 (max error = 9.65937e-10 <= 1e-09).
+
+Simulation completed. Results saved to thecline_dexp_c2_1_b0_patch_s1_0.050_s2_-0.050_cline.csv
+Completed run with boundary=0, c=2, s=0.05
+Running patch mode with dexp kernel.
+Patch-allele convention: p is favored in the patch.
+Selection: s1=0.05, s2=-0.05
+Selection update: dominant
+Generation mode: auto; equilibrium tolerance = 1e-09
+Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completed
+Equilibrium reached at generation 479 (max error = 9.96856e-10 <= 1e-09).
+
+Simulation completed. Results saved to thecline_dexp_c2_1_b1_patch_s1_0.050_s2_-0.050_cline.csv
+Completed run with boundary=1, c=2, s=0.05
+All simulations completed.
