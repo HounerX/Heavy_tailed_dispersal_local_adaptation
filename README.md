@@ -54,62 +54,43 @@ g++ -O3 -std=c++17 -I Eigen/ clinesim_v7.cpp -o clinesim_v7
 `MODE` is required and must be the first argument. It determines the spatial selection landscape.
 
   
-
 ### Selection modes
 
-  
-  
-  
-  
-  
-  
-  
+The first argument after `./clinesim` specifies how selection changes across space.
+
+| Mode | Description |
+|---|---|
+| `patch` | Selection is constant and positive inside the central patch and constant and negative outside it. The patch extends from $-b$ to $+b$. |
+| `vshape` | Selection is strongest at the center, decreases linearly with distance, and crosses zero at $\lvert x\rvert=b$. |
+| `smoothpatch` | Selection is strongest at the center and changes smoothly toward the outside value. Here, `b` controls the width of the selected region. |
+| `standard` | The habitat contains two environments: selection is $s_1$ on the left and $s_2$ on the right. |
+| `sigmoid` | A smooth central patch. Selection is approximately $s_1$ near the center, crosses zero at $\lvert x\rvert=b$, and approaches $s_2$ outside the patch. |
+
+For `patch`, `vshape`, `smoothpatch`, and `sigmoid`, the patch allele begins at frequency 1 inside $\lvert x\rvert\le b$ and 0 outside. For `standard`, it begins at frequency 0 on the left and 1 on the right.
 
 ### Command-line options
 
-  
-
 | Option | Default | Description |
+|---|---:|---|
+| `-k STRING` | `dexp` | Dispersal kernel. Accepted values are `dexp`, `dweibull`, and `mixnorm`. |
+| `-c FLOAT` | `2.0` | Kernel-shape parameter. For `dexp` and `dweibull`, it controls the distributional shape. For `mixnorm`, it specifies the kurtosis. |
+| `-H INT` | `250` | Habitat half-length. The spatial domain is $[-H,H]$. |
+| `-s FLOAT` | `0.025` | Symmetric selection magnitude. Without `-asym`, the program sets $s_1=+s$ and $s_2=-s$. |
+| `-asym` | off | Allows separate selection coefficients to be specified with `-s1` and `-s2`. |
+| `-s1 FLOAT` | — | Selection inside or at the center of the patch. In `standard` mode, this is selection on the left. Normally positive. Requires `-asym`. |
+| `-s2 FLOAT` | — | Selection outside the patch. In `standard` mode, this is selection on the right. Normally negative. Requires `-asym`. |
+| `-slope FLOAT` | `0.019` | For `sigmoid` mode only, the absolute slope where selection crosses zero at $\lvert x\rvert=b$. |
+| `-dominant` | off | Uses the dominant-allele update $p'=p+s(x)p(1-p)^2$. Without this flag, the additive update $p'=p+s(x)p(1-p)$ is used. |
+| `-Ne INT` | `10000` | Effective population size used for Wright–Fisher drift. Use `-Ne -1` for a deterministic simulation without drift. |
+| `-b INT` | `10` | Controls the patch width. It is the patch boundary in `patch`, the zero crossing in `vshape` and `sigmoid`, and the width parameter in `smoothpatch`. It is not used in `standard` mode. |
+| `-gens INT` | `10000` | Number of generations to simulate. |
+| `-gens auto` | — | Runs until the largest allele-frequency change between consecutive generations is at most $10^{-9}$. This is best used with `-Ne -1`. |
+| `-o STRING` | `output` | Output filename prefix. Do not include the automatically generated selection-coefficient suffix or `.csv` extension. |
+| `-seed INT` | `88` | Random-number seed for genetic drift. It has no effect when `-Ne -1` is used. |
 
-| -------------- | -------: | --------------------------------------------------------------------------------------------------------------------------------------- |
+If `-asym` is supplied, both `-s1` and `-s2` must also be supplied. Any value supplied with `-s` is then ignored.
 
-|  `-k STRING`  |  `dexp`  | Dispersal kernel. Accepted values are `dexp` and `dweibull`. |
-
-|  `-c FLOAT`  |  `2.0`  | Kernel-shape parameter. For `dexp` and `dweibull`, this controls the distributional shape. For `mixnorm`, it specifies the kurtosis. |
-
-|  `-H INT`  |  `250`  | Habitat half-length. The spatial domain is \([-H,H]\). |
-
-|  `-s FLOAT`  |  `0.025`  | Symmetric selection magnitude. Without `-asym`, the program sets \(s_1=+s\) and \(s_2=-s\). |
-
-|  `-asym`  | off | Enables separate, signed selection coefficients supplied with `-s1` and `-s2`. |
-
-|  `-s1 FLOAT`  | — | Selection at the patch center or inside the patch. Normally positive. Requires `-asym`. |
-
-|  `-s2 FLOAT`  | — | Selection outside the patch. Normally negative. Requires `-asym`. |
-
-|  `-slope FLOAT`  |  `0.019`  | For `sigmoid` mode only, the absolute slope at the zero crossing \(\lvert x\rvert=b\). The actual slope is `-abs(slope)`. |
-
-|  `-dominant`  | off | Uses the dominant-allele update \(p'=p+s(x)p(1-p)^2\). Without this flag, the additive update \(p'=p+s(x)p(1-p)\) is used. |
-
-|  `-Ne INT`  |  `10000`  | Effective population size used for Wright–Fisher drift. Use `-Ne -1` for a deterministic simulation without drift. |
-
-|  `-b INT`  |  `10`  | Patch half-width or selection-landscape parameter. Its exact meaning depends on `MODE`; see the mode table above. |
-
-|  `-gens INT`  |  `10000`  | Number of generations to simulate. |
-
-|  `-gens auto`  | — | Runs until the largest allele-frequency change between consecutive generations is at most \(10^{-9}\). This is best used with `-Ne -1`. |
-
-|  `-o STRING`  |  `output`  | Output filename prefix. Do not include the final selection-coefficient suffix or `.csv` extension. |
-
-|  `-seed INT`  |  `88`  | Random-number seed for genetic drift. It has no effect when `-Ne -1` is used. |
-
-  
-
-If `-asym` is supplied, both `-s1` and `-s2` are required. In this case, any value supplied with `-s` is ignored.
-
-  
-
-If `-s1` or `-s2` is supplied without `-asym`, both values are ignored and the symmetric value supplied with `-s` is used instead with the default value.
+If `-asym` is not supplied, values given with `-s1` or `-s2` are ignored. The program instead uses $s_1=+s$ and $s_2=-s$, with $s=0.025$ by default.
 
   
 
