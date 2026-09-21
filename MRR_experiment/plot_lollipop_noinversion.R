@@ -17,8 +17,8 @@ library(patchwork)
 # 1. CONFIGURATION
 # -----------------------------------------------------------------------------
 
-INPUT_FILE <- "./coupled_qx_fast_splitS_bishop_linear_sin0.246_sout0.372_bishopsimulated.csv"
-OUTPUT_PDF <- "./moth_cline_sigmoid_bishopMRR.pdf"
+INPUT_FILE <- "./bishop_simulated_cline_bishop_linear_sin0.246_sout0.372.csv"
+OUTPUT_PDF <- "./bishop_simulated_cline_fitting.pdf"
 
 # --- PATCH BOUNDARY (b) ---
 PATCH_B_VAL <- 137.1

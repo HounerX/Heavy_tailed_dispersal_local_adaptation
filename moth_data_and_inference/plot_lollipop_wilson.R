@@ -18,12 +18,12 @@ library(binom)
 # 1. CONFIGURATION
 # -----------------------------------------------------------------------------
 
-INPUT_FILE <- "./coupled_qx_fast_splitS_bishop_linear_sin0.246_sout0.372.csv"
-OUTPUT_PDF <- "./moth_cline_sigmoid_best_wilson.pdf"
+
+INPUT_FILE <- "./carbonaria_early_bishop_linear_sin0.246_sout0.372.csv"
+OUTPUT_PDF <- "../Figures/moth_cline_sigmoid_best_wilson.pdf"
 
 # --- PATCH BOUNDARY (b) ---
-# We use the absolute value to fold the symmetric selection patch
-PATCH_B_VAL <- 134.9
+PATCH_B_VAL <- 134.7
 
 # --- MAX DISTANCE BEYOND PATCH ---
 # How far past the patch boundary (b) to extend the plot.

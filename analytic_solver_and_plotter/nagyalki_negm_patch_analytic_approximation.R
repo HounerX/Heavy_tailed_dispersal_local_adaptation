@@ -18,8 +18,8 @@ theme_set(theme_minimal(base_size = 11))
 # ==============================================================================
 # 0. CONFIGURATION: TARGET & NORMAL FILES
 # ==============================================================================
-target_csv_file <- "./sims/additive_step/thecline_dexp_c0.20_1_b15_patch_s1_0.100_s2_-0.100_cline.csv"
-normal_csv_file <- "./sims/additive_step/thecline_dexp_c2_1_b15_patch_s1_0.100_s2_-0.100_cline.csv"
+target_csv_file <- "../sims/additive_step/thecline_dexp_c0.20_1_b15_patch_s1_0.100_s2_-0.100_cline.csv"
+normal_csv_file <- "../sims/additive_step/thecline_dexp_c2_1_b15_patch_s1_0.100_s2_-0.100_cline.csv"
 
 #target_csv_file <- "../v4_sims/bulk_validation/thecline_dexp_c0.2_1_b5_patch_s1_0.050_s2_-0.050_cline.csv"
 #normal_csv_file <- "../v4_sims/bulk_validation/thecline_dexp_c2_1_b5_patch_s1_0.050_s2_-0.050_cline.csv"
@@ -906,7 +906,7 @@ combined_plot <- pA / (pB | pC) +
 print(combined_plot)
 
 out_prefix <- paste0(
-  "Theory_figures/plot_3panel_",
+  "../Figures/plot_3panel_",
   tools::file_path_sans_ext(basename(target_csv_file)),
   "_analytic"
 )
@@ -952,7 +952,7 @@ print(p_tail)
 
 ggsave(
   paste0(
-    "Theory_figures/plot_exterior_tail_",
+    "../Figures/plot_exterior_tail_",
     tools::file_path_sans_ext(basename(target_csv_file)),
     "_analytic.pdf"
   ),

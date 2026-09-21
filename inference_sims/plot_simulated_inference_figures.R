@@ -376,7 +376,7 @@ p_power <- ggplot(df_res, aes(x = kurtosis, y = prop_rejected, color = Simulatio
 
 # Save the individual power plot
 ggsave(
-  "p_power_all.pdf",
+  "../Figures/p_power_all.pdf",
   p_power,
   width = 16,
   height = 8,
@@ -421,17 +421,9 @@ print(final_plot)
 # =========================================================
 
 ggsave(
-  "all_parameters_with_sampling_from_combined_replicates.pdf",
+  "../Figures/all_parameters_with_sampling_from_combined_replicates.pdf",
   final_plot,
   width = 18,
   height = 12
 )
 
-ggsave(
-  "all_parameters_with_sampling_from_combined_replicates.png",
-  final_plot,
-  width = 18,
-  height = 12,
-  dpi = 600,
-  bg = "white"
-)
