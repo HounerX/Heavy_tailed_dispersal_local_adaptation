@@ -852,7 +852,7 @@ pA <- ggplot() +
     axis.line = element_line(color = "black", linewidth = 0.75),
     axis.title.y.right = element_text(color = "gray50", size = 10, angle = 90, vjust = 0.5),
     axis.text.y.right  = element_text(color = "gray50", size = 8),
-    legend.position = c(0.5, 0.3), legend.justification = c(0.5, 0.5),
+    legend.position = c(0.02, 0.02), legend.justification = c(0, 0),
     legend.background = element_rect(fill = alpha("white", 0.85), color = NA),
     legend.margin = margin(t = 1, r = 3, b = 1, l = 3), 
     legend.spacing.y = unit(0.1, "lines"),              
@@ -937,15 +937,20 @@ p_tail <- ggplot() +
   ) +
   scale_y_log10() + scale_color_shared + scale_linetype_shared + scale_linewidth_shared +
   labs(
-    title = "Exterior Tail Analytical vs Simulation (x >= b)",
     x = "Distance from patch center (x)",
     y = "Allele frequency p(x), log scale"
   ) +
   shared_guides +
   theme(
     panel.grid = element_blank(), axis.line = element_line(color = "black", linewidth = 0.75),
-    legend.position = "right",
-    legend.title = element_text(face = "bold")
+    legend.position = c(0.02, 0.02),
+    legend.justification = c(0, 0),
+    legend.background = element_rect(fill = alpha("white", 0.85), color = NA),
+    legend.margin = margin(t = 1, r = 3, b = 1, l = 3),
+    legend.spacing.y = unit(0.1, "lines"),
+    legend.title = element_text(size = 8, face = "bold"),
+    legend.text = element_text(size = 7),
+    legend.key.height = unit(0.6, "lines")
   )
 
 print(p_tail)

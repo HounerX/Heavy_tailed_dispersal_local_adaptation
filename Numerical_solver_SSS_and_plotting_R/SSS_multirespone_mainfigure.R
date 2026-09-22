@@ -20,7 +20,7 @@ DOMINANCE_MODE <- "dominant"
 
 
 fatness_vals  <- c(0.2,0.3)
-fatness_codes <- c("c0.2","c0.3")
+fatness_codes <- c("c0.20","c0.30")
 
 
 

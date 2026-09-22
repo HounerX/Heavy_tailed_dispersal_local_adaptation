@@ -20,10 +20,10 @@ theme_set(theme_minimal(base_size = 11))
 # 0. CONFIGURATION: TARGET & NORMAL FILES
 # ==============================================================================
 # Replace these strings with your exact file paths
-target_csv_file <- "../sims/additive_step/thecline_dexp_c0.20_1_b15_patch_s1_0.100_s2_-0.100_cline.csv"
+target_csv_file <- "../sims/additive_step/thecline_dexp_c0.20_1_b15_patch_s1_0.050_s2_-0.050_cline.csv"
 
 # --- TOGGLE FOR ORIGINAL KERNEL TAIL --- (FALSE uses the GPD approximation rather than the original tail)
-USE_ORIGINAL_FY <- TRUE 
+USE_ORIGINAL_FY <- FALSE 
 
 filename_only <- tolower(basename(target_csv_file))
 

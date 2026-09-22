@@ -233,7 +233,7 @@ gg_z <- ggplot() +
 
 
 ggsave(
-  filename = "seperation_of_spatialscales_fig.pdf",
+  filename = "../Figures_labeled/seperation_of_spatialscales_fig.pdf",
   plot = gg_z,
   width = 8,
   height = 4,
