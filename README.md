@@ -231,7 +231,7 @@ USE_ORIGINAL_FY <- TRUE
 
 You can run SSS_multirespone_mainfigure.R in the “Numerical_solver_SSS_and_plotting_R” folder
 
-** To produce Figure 3**
+**To produce Figure 3**
 set
 ```
 file_sims <- "../sims/additive_step/"
@@ -256,7 +256,7 @@ STEP_DONOR_MODE <- "hard_donor"
 ```
 
 
-** To produce Figure A.3**
+**To produce Figure A.3**
 
 set
 
@@ -284,7 +284,7 @@ STEP_DONOR_MODE <- "hard_donor"
 
 
 
-** To produce Figure A.4**
+**To produce Figure A.4**
 
 
 set
@@ -311,7 +311,7 @@ STEP_DONOR_MODE <- "hard_donor"
 
 ```
 
-** To produce Figure A.5**
+**To produce Figure A.5**
 set
 ```
 file_sims <- "../sims/dominant_sigmoid/"
@@ -337,7 +337,7 @@ STEP_DONOR_MODE <- "local_cline"
 ```
 The steepness parameter k=0.39 to match the 0.019 slope that was emperically measured for the moth cline  as outlined in the paper
 
-** To produce Figure A.6**
+**To produce Figure A.6**
 
 
 ```
@@ -423,7 +423,7 @@ OUTPUT_PDF <- "../Figures/moth_cline_sigmoid_best.pdf"
 # --- PATCH BOUNDARY (b) ---
 PATCH_B_VAL <- 134.7 #(this is the fitted value; manually inputed)
 ```
- **For Figure A. 14** 
+ **For Figure A. 14**
 This is the same plot but with the wilson binomial confidence intervals for the data, run  "plot_lollipop_wilson.R"
 with the same configuration as before 
 
