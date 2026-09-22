@@ -18,7 +18,7 @@ library(patchwork)
 # -----------------------------------------------------------------------------
 
 INPUT_FILE <- "./bishop_simulated_cline_bishop_linear_sin0.246_sout0.372.csv"
-OUTPUT_PDF <- "./bishop_simulated_cline_fitting.pdf"
+OUTPUT_PDF <- "../Figures/bishop_simulated_cline_fitting.pdf"
 
 # --- PATCH BOUNDARY (b) ---
 PATCH_B_VAL <- 137.1

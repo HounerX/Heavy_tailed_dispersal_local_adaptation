@@ -17,8 +17,8 @@ library(tidyverse)
 # USER SETTINGS
 # ============================================================
 
-THEORY_FOLDER <- "./additive_step/"
-FINITE_FOLDER <- "./additive_step/Ne_check/Ne_checkreps/"
+THEORY_FOLDER <- "../sims/additive_step/"
+FINITE_FOLDER <- "../sims/additive_step/Ne_check_with_reps/"
 
 OUTPUT_PDF <- "drift_replicate_rmse_boxplot.pdf"
 OUTPUT_CSV <- "drift_replicate_rmse.csv"

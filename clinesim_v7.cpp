@@ -537,7 +537,7 @@ void show_help()
 "  -Ne INT        Effective population size (-1 => deterministic)\n"
 "  -b INT         Boundary / zero-crossing parameter for vshape/sigmoid (default: 10)\n"
 "  -gens INT|auto Number of generations (default: 10000).\n"
-"                 Use auto to stop when max |p(t+1)-p(t)| <= 0.001.\n"
+"                 Use auto to stop when max |p(t+1)-p(t)| <= 1e-09.\n"
 "  -o STRING      Output filename prefix (default: output)\n"
 "  -seed INT      RNG seed (default: 88)\n";
 }

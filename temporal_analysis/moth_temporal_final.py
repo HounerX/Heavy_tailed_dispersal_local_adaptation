@@ -37,24 +37,23 @@ except ImportError:
 # ==============================================================================
 DATA_FILE = "carbonaria_early_table.csv"
 RECENT_DATA_FILE = "carbonaria_recent_table.csv"
-
+TEMPORAL_CLINES_FILE = "temporal_cline_predictions_bezier.csv"
 # Temporal analysis: 30 generations from the historical cline to the recent cline.
 TEMPORAL_GENERATIONS = 30
 
+
+USE_THREE_BEZIER_INITIAL_CONDITION = False
 # True  -> 3 connected cubic Bezier sections describe the historical cline;
 #          compare Bezier->heavy vs Bezier->diffusion with an LRT.
 # False -> fit historical heavy and diffusion equilibria; compare H/H, H/D, D/D by AIC.
-USE_THREE_BEZIER_INITIAL_CONDITION = False
 
-# Three-piece Bezier settings. These are descriptive-initial-condition settings,
-# not a second numerical solver configuration.
+# Three-piece Bezier settings.
 BEZIER_BREAK_SEARCH_HALF_WIDTH_KM = 10.0
 BEZIER_BREAK_GRID_POINTS = 7
 BEZIER_MIN_SECTION_WIDTH_KM = 10.0
 BEZIER_EPS = 1e-8
 BEZIER_MIRROR_ABOUT_ZERO = True
 BEZIER_CONTROLS_FILE = "temporal_three_bezier_controls.csv"
-TEMPORAL_CLINES_FILE = "temporal_cline_predictions_bezier.csv"
 
 # Parameters & inference flags
 INFER_SELECTION     = False

@@ -22,6 +22,8 @@ theme_set(theme_minimal(base_size = 11))
 # Replace these strings with your exact file paths
 target_csv_file <- "../sims/additive_step/thecline_dexp_c0.20_1_b15_patch_s1_0.100_s2_-0.100_cline.csv"
 
+# --- TOGGLE FOR ORIGINAL KERNEL TAIL --- (FALSE uses the GPD approximation rather than the original tail)
+USE_ORIGINAL_FY <- TRUE 
 
 filename_only <- tolower(basename(target_csv_file))
 
@@ -52,10 +54,10 @@ if (!DOMINANCE_MODE %in% c("additive", "dominant")) {
 # Match the deterministic dominant update used by the C++ simulator
 DOMINANT_REACTION_FORM <- "cpp_euler"
 
-SIGMOID_K <- 0.38  #0.38 for s1 and s2=0.1 #0.76 for s1 and s2=0.05; the k depends
+SIGMOID_K <- 0.38  #0.38 for s1 and s2=0.1 #0.76 for s1 and s2=0.05; 
+#the k depends on the slope chosen and here it is default for slope=0.019 
+#similar to the emperical slope of the moth selection landscape we use in the paper
 
-# --- TOGGLE FOR ORIGINAL KERNEL TAIL --- (FALSE uses the GPD approximation rather than the original tail)
-USE_ORIGINAL_FY <- TRUE 
 
 b_match <- regmatches(filename_only, regexpr("b[0-9]+", filename_only))
 if (length(b_match) > 0) {

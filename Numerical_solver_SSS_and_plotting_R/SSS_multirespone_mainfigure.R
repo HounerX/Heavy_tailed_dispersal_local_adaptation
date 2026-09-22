@@ -9,34 +9,44 @@ library(Matrix)
 # ==============================================================================
 # 0. CONFIGURATION
 # ==============================================================================
-file_sims <- "../sims/dominant_step/"
+file_sims <- "../sims/dominant_sigmoid/"
 
 SOLVER_TYPE <- "sss_approx"
-if (!identical(SOLVER_TYPE, "sss_approx")) {
-  stop("This script is configured for the SSS approximation solver only.")
-}
 
 # Options: "asym_step", "sigmoid"
-SELECTION_TYPE <- "asym_step"
+SELECTION_TYPE <- "sigmoid"
+KERNEL <- "dexp"
+DOMINANCE_MODE <- "dominant"
+
+
+fatness_vals  <- c(0.2,0.3)
+fatness_codes <- c("c0.2","c0.3")
+
+
+
+
+
+s1 <- 0.1
+s2 <- 0.1
 
 # Used only when SELECTION_TYPE is "asym_step".
-# Options: "hard_donor", "local_cline"
+# Options: "hard_donor" uses the 1/0 approximation shown in the paper, "local_cline" uses the q(x) coupled system shown in the paper
 STEP_DONOR_MODE <- "local_cline"
+
 if (!STEP_DONOR_MODE %in% c("hard_donor", "local_cline")) {
   stop("STEP_DONOR_MODE must be either 'hard_donor' or 'local_cline'.")
 }
 
-SIGMOID_K <- 0.38 #this is based on selection values sin=sout=0.1  with moth like gradient at x=0  of 0.019 
+
+
+
+SIGMOID_K <- 0.38 #this is based on selection values sin=sout=0.1  with moth like gradient at x=0  of 0.019 which is used throughout the study
 
 b_seq <- c(0:20)
 profile_bs <- c(6,20)
 
 zoom_in=FALSE
 
-s1 <- 0.05
-s2 <- 0.05
-
-DOMINANCE_MODE <- "dominant"
 if (!DOMINANCE_MODE %in% c("additive", "dominant")) {
   stop("DOMINANCE_MODE must be either 'additive' or 'dominant'.")
 }
@@ -46,16 +56,12 @@ if (!DOMINANT_REACTION_FORM %in% c("cpp_euler", "exact_viability")) {
   stop("DOMINANT_REACTION_FORM must be either 'cpp_euler' or 'exact_viability'.")
 }
 
-KERNEL <- "dexp"
 if (!KERNEL %in% c("dexp", "dweibull")) {
   stop("KERNEL must be either 'dexp' or 'dweibull'.")
 }
 kernel_prefix <- ifelse(KERNEL == "dweibull", "dweibull", "dexp")
 kernel_label  <- ifelse(KERNEL == "dweibull", "Weibull", "Stretched exponential")
 CENTER_ZOOM_MIN_2B <- 20
-
-fatness_vals  <- c(0.2,0.3)
-fatness_codes <- c("c0.2","c0.3")
 
 S_INNER <- s1
 S_OUTER <- s2

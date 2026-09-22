@@ -411,8 +411,13 @@ bottom_params <- (p_sigma + p_mtail + p_gamma) /
   (p_xi + p_sigma_tilde)
 
 final_plot <- bottom_params +
-  plot_layout(heights = c(1, 2.7)) +
-  plot_annotation(theme = theme(plot.margin = margin(5, 5, 5, 5)))
+  plot_layout(heights = c(1, 2.7), guides = "collect") +
+  plot_annotation(theme = theme(plot.margin = margin(5, 5, 5, 5))) &
+  theme(
+    legend.position = "bottom",
+    legend.box = "horizontal",
+    legend.box.just = "center"
+  )
 
 print(final_plot)
 
@@ -426,4 +431,3 @@ ggsave(
   width = 18,
   height = 12
 )
-

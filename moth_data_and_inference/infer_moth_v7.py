@@ -38,6 +38,12 @@ except ImportError:
 DATA_FILE = "carbonaria_early_table.csv"
 OUTPUT_PREFIX = "carbonaria_early"
 
+# Selection model option.
+#   "bishop_linear"        -> continuous sigmoidal selection mimicking Bishop 1972 slope
+#   "asym_step"  -> asymmetric step selection: +s_in inside, -s_out outside.
+SELECTION_MODEL = "asym_step"
+
+
 # Parameters & inference flags
 INFER_SELECTION     = False
 SYMMETRIC_SELECTION = False
@@ -76,10 +82,6 @@ SOLVE_DX = 0.1
 DOMAIN_BOUND = 250.0
 
 
-# Selection model option.
-#   "bishop_linear"        -> continuous sigmoidal selection mimicking Bishop 1972 slope
-#   "stepwise", "asym_step"  -> asymmetric step selection: +s_in inside, -s_out outside.
-SELECTION_MODEL = "asym_step"
 _model_key = SELECTION_MODEL.lower().strip()
 if _model_key == "bishop_linear":
     SELECTION_TYPE = "bishop_linear"
