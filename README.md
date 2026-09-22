@@ -389,6 +389,7 @@ OUTPUT_PDF <- "./temporal_cline_fit_sigmoidal.pdf"
 ```
 
 ## MRR experiment simulation
+Go to the folder `MRR_experiment`
 
 ### Figure A.16
 
