@@ -431,3 +431,47 @@ ggsave(
   width = 18,
   height = 12
 )
+
+# =========================================================
+# SAMPLING TRANSECT (TOP) + POWER (BOTTOM)
+# =========================================================
+
+p_sampling_panel <- p_sampling +
+  scale_shape_manual(
+    values = c("center" = 16, "tail" = 17),
+    labels = c(
+      "center" = "Inside the patch (|x| \u2264 b)",
+      "tail"   = "Outside the patch (|x| > b)"
+    ),
+    guide = guide_legend(
+      title = "Sampling",
+      override.aes = list(color = "black", size = 3.5)
+    )
+  ) +
+  guides(color = "none") +
+  theme(
+    legend.position = "bottom",
+    legend.text = element_text(size = 14)
+  )
+
+p_power_panel <- p_power +
+  guides(color = guide_legend(title = legend_title)) +
+  theme(
+    legend.position = "bottom",
+    legend.text = element_text(size = 14),
+    legend.key.width = unit(2.5, "cm")
+  )
+
+sampling_power_plot <- (p_sampling_panel / p_power_panel) +
+  plot_layout(heights = c(1, 1.4))
+
+print(sampling_power_plot)
+
+ggsave(
+  "../Figures/sampling_and_power.pdf",
+  sampling_power_plot,
+  width = 12,
+  height = 11,
+  dpi = 800,
+  bg = "white"
+)
