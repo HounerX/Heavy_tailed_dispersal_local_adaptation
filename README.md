@@ -38,7 +38,7 @@ capabilities("cairo")
 If this returns `FALSE`, your installation of R lacks working Cairo support. On a Mac, install [XQuartz](https://www.xquartz.org/),  then restart your computer  and install again
 ```r
 install.packages("Cairo")
-```r
+```
 
 ### Basic usage
 
