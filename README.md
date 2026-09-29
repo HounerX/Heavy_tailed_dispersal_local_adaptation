@@ -1,4 +1,5 @@
 
+
 ## Compiling and running the cline simulator
 
 ### Requirements
@@ -9,7 +10,7 @@ On Linux:
 
 ```bash
 sudo apt update
-sudo apt install g++ libeigen3-dev
+sudo apt install g++ libeigen3-dev libcairo2
 ```
 
 Compile the program with:
@@ -17,6 +18,27 @@ Compile the program with:
 ```bash
 g++ -O3 -std=c++17 -I Eigen/ clinesim_v7.cpp -o clinesim_v7
 ```
+### R requirements
+
+Install R, then run the following command in R to install the packages used by the analysis and plotting scripts:
+
+```r
+install.packages(c(
+  "ggplot2", "dplyr", "tidyr", "patchwork", "Matrix",
+  "scales", "readr", "tibble", "binom"
+))
+```
+
+Some scripts save figures using `cairo_pdf()`. Check support with:
+
+```r
+capabilities("cairo")
+```
+
+If this returns `FALSE`, your installation of R lacks working Cairo support. On a Mac, install [XQuartz](https://www.xquartz.org/),  then restart your computer  and install again
+```r
+install.packages("Cairo")
+```r
 
 ### Basic usage
 
@@ -219,7 +241,7 @@ KERNEL <- "dexp"
 DOMINANCE_MODE <- "dominant"
 
 fatness_vals  <- c(0.2,0.3)
-fatness_codes <- c("c0.2","c0.3")
+fatness_codes <- c("c0.20","c0.30")
 
 s1 <- 0.1
 s2 <- 0.1
@@ -228,7 +250,7 @@ s2 <- 0.1
 STEP_DONOR_MODE <- "local_cline"
 ```
 
-The steepness parameter is $k=0.38$, matching the empirically measured slope of 0.019 for the moth cline, as outlined in the paper.
+The steepness parameter is $k=0.38$ in the script, matching the empirically measured slope of 0.019 for the moth cline for s=0.1, as outlined in the paper. This k value is dependent on s1 and s2 (so it will be different when fitting the moth data). Please refer to Material and Methods for details 
 
 **To produce Figure A.6, set:**
 
@@ -397,7 +419,7 @@ Run `bishop_mrr_simulation_fixed_empirical_SSS_labels.R` to reproduce the figure
 
 ### Figure A.17
 
-In this analysis, we simulate the MRR experiments using data collected by Bishop (1972); refer to the paper for more details. In the `moth_data_and_inference` folder, run `bishop_emperical_cline_maker.R` to generate the equilibrium cline using Bishop's measured empirical moth dispersal distribution, under the same selection landscape used in Figure 5 and with the same sampling scheme (spacing and sample sizes) as the original cline.
+In this analysis, we simulate the MRR experiments using data collected by Bishop (1972); refer to the paper for more details. In the `moth_data_and_inference` folder, run `bishop_empirical_equilibrium_cline_maker.R` to generate the equilibrium cline using Bishop's measured empirical moth dispersal distribution, under the same selection landscape used in Figure 5 and with the same sampling scheme (spacing and sample sizes) as the original cline.
 
 Then run `infer_moth_v7.py` in the same folder; it is already configured with the filenames for the simulated cline. This will output the fitted cline as `bishop_simulated_cline_bishop_linear_sin0.246_sout0.372.csv`, with the fitting parameters printed to the console and saved in the `_summary` file. Finally, to reproduce Figure A.17, run `plot_lollipop_noinversion.R`.
 
@@ -408,4 +430,4 @@ Then run `infer_moth_v7.py` in the same folder; it is already configured with th
 
 **Producing Figure 4**
 
-To numerically solve the IDE in Fourier space and plot Figure 4 , run “fourier_numerical_simulation2”
+To numerically solve the IDE in Fourier space and plot Figure 4 , run “fourier_numerical_simulation2.R” in the main folder

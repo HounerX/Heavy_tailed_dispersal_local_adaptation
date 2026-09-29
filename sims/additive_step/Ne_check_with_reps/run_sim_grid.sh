@@ -2,7 +2,7 @@
 
 
 
-g++ -O3 -std=c++17 -I Eigen/ clinesim_v7.cpp -o clinesim_v7
+g++ -O3 -std=c++17 -I ../../../src/Eigen/ ../../../src/clinesim_v7.cpp -o clinesim_v7
 
 
 # Number of independent replicates per parameter combination

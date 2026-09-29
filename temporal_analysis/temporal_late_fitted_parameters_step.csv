@@ -1,0 +1,4 @@
+scenario,initial_cline,temporal_dispersal,sigma_star_sq,m_tail,gamma,xi,sigma_tilde,s_neg,m_tail_status,recent_logLik,k_temporal,conditional_temporal_AIC,comparison_group,directly_comparable_same_p0,delta_AIC,AIC_weight
+HH,heavy equilibrium historical cline,heavy,0.6564804954302718,0.24120411732420882,25.189079117990936,0.11538396922121644,0.47573902505233556,0.22942748241524236,fitted,-54.28479653709377,6,120.56959307418754,Same fitted HEAVY historical cline,True,8.279246268129896,0.01567910327791569
+HD,heavy equilibrium historical cline,diffusion,163.83704841783825,0.0,,,,0.22724076236578233,fixed at 0,-54.14517340302882,2,112.29034680605764,Same fitted HEAVY historical cline,True,0.0,0.9843208967220842
+DD,diffusion equilibrium historical cline,diffusion,245.13726235599995,0.0,,,,0.26659018085991715,fixed at 0,-54.32272875043884,2,112.64545750087768,Separate diffusion-initial-cline scenario,False,,

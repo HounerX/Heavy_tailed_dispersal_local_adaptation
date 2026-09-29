@@ -1,6 +1,5 @@
-# Full Reproduction of Saccheri et al. (2008) Figure 2
-# Includes EVERY data point from supplementary tables
-
+# Full Reproduction of Saccheri et al. (2008) 1-D cline from 2D data in the supplement
+#The clines are centered around Abersoch so Abersoch is x=0 since  Abersoch is the leftmost point here
 library(ggplot2)
 library(dplyr)
 
@@ -12,14 +11,8 @@ yb <- 439.4  # Leeds northing (km)
 
 V_x <- xb - xa
 V_y <- yb - ya
-V_length <- sqrt(V_x^2 + V_y^2)  # 202.3 km transect length
+V_length <- sqrt(V_x^2 + V_y^2) 
 
-calculate_distance <- function(easting, northing) {
-  t <- ((easting - xa)*V_x + (northing - ya)*V_y)/(V_x^2 + V_y^2)
-  t <- pmax(0, pmin(t, 1))  # Constrain to 0-1 range
-  distance <- t * V_length
-  return(distance)
-}
 
 # 2. Load ALL Data from Supplementary Tables -----------------------------------
 # Historical data (1959-1975) from Table S1
@@ -302,13 +295,13 @@ early_data <- tibble::tribble(
   # Roewen (1970-1975)
   275.5, 372.0, 1, 1, 36, 72,
   # Tregarth (1962-1969)
-  260.5, 368.5, 0, 0, 88, 67,
+  260.5, 368.5, 6, 0, 88, 67,
   # Tregarth (1970-1975)
   260.5, 368.5, 0, 0, 58, 72,
   # Bangor (1963-1973)
   258.5, 371.5, 1, 0, 39, 72,
   # Llangrist (1968-1969)
-  244.5, 374.5, 0, 0, 24, 72,
+  244.5, 374.5, 0, 0, 24, 67,
   # Abersoch (1974-1975)
   231.5, 328.5, 0, 0, 99, 72
 )
@@ -396,7 +389,7 @@ sin_phi  <- sin(phi)
 # 3-b.  Helper for C1 coordinate
 c1_coord <- function(e, n) e * cos_phi + n * sin_phi
 
-# 3-c.  Abersoch sets the zero point (band 0)
+# 3-c.  Abersoch sets the zero point
 c1_origin <- c1_coord(231.5, 328.5)   # GR 2315 3285
 
 # 3-d.  Unified processing function
@@ -413,68 +406,10 @@ process_data <- function(df) {
 
 early_processed  <- process_data(early_data)
 recent_processed <- process_data(recent_data)
-# ------------------------------------------------------------------
-# 4.  Publication-quality plot on the C1 axis  *with vertical lines*
-# ------------------------------------------------------------------
 
-# (re-compute steepest points first, because the plot needs them)
-find_steepest_point <- function(data, span = 0.5) {
-  lo <- loess(frequency ~ C1, data = data, span = span)
-  grid <- seq(min(data$C1), max(data$C1), length.out = 1000)
-  pred <- predict(lo, data.frame(C1 = grid))
-  slope <- diff(pred) / diff(grid)
-  grid[ which.max(abs(slope)) ]
-}
-
-steepest_early  <- find_steepest_point(early_processed,  span = 0.25)
-steepest_recent <- find_steepest_point(recent_processed, span = 0.60)
-
-library(ggplot2)
-
-ggplot() +
-  # Early data (1964-1969 solid, 1970-1975 open)
-  geom_point(data = early_processed,
-             aes(x = C1, y = frequency, shape = factor(date_code)),
-             size = 2.5, colour = "#1F77B4", alpha = 0.7) +
-  geom_smooth(data = early_processed,
-              aes(x = C1, y = frequency),
-              method = "loess", span = 0.25, formula = y ~ x, degree = 2,
-              colour = "#1F77B4", linetype = "dashed", se = FALSE) +
-  
-  # Recent data (2000-2006)
-  geom_point(data = recent_processed,
-             aes(x = C1, y = frequency),
-             shape = 15, size = 2.5, colour = "#D62728") +
-  geom_smooth(data = recent_processed,
-              aes(x = C1, y = frequency),
-              method = "loess", span = 0.45, formula = y ~ x, degree = 2,
-              colour = "#D62728", se = FALSE) +
-  
-  # ←---  vertical dashed lines at steepest slopes  ---→
-  geom_vline(xintercept = steepest_early,  colour = "#1F77B4", linetype = "solid", size = 1) +
-  geom_vline(xintercept = steepest_recent, colour = "#D62728",  linetype = "solid", size = 1) +
-  
-  scale_shape_manual(values = c(16, 1),
-                     labels = c("1964-1969", "1970-1975")) +
-  scale_x_continuous("Distance along C1 axis (km)",
-                     limits = c(0, 240), breaks = seq(0, 240, 40),
-                     expand = c(0, 0)) +
-  scale_y_continuous("Frequency of carbonaria",
-                     labels  = scales::percent_format(accuracy = 1),
-                     limits  = c(0, 1), expand = c(0, 0)) +
-  theme_classic() +
-  theme(
-    panel.grid.major = element_line(colour = "grey90"),
-    legend.position  = c(0.82, 0.82),
-    legend.title     = element_blank(),
-    plot.title       = element_text(hjust = 0.5, face = "bold", size = 14),
-    axis.title       = element_text(size = 12),
-    axis.text        = element_text(size = 10)
-  ) +
-  guides(shape = guide_legend(override.aes = list(size = 3, alpha = 1)))
 
 # ------------------------------------------------------------------
-# 6.  Export 〈x-coord, frequency, total〉 tables (reflected so Leeds ≈ 0)
+# 4.  Export 〈x-coord, frequency, total〉 tables (reflected so Leeds ≈ 0)
 # ------------------------------------------------------------------
 d_max <- max(c(early_processed$C1, recent_processed$C1))
 

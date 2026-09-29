@@ -58,6 +58,9 @@ B_PARAM_GUESS = 136
 # Fixed steepness used only when INFER_K is False.
 K_FIXED = 0.128
 
+#Check material and methods for derivation of the K_fixed and s_in and s_out for the moth data
+
+
 # Bounds/constraints (box bounds on single parameters).
 TAIL_MASS_MAX = 0.9999
 XI_MIN = 0        # xi may be set negative here if desired (matches R implementation)
@@ -67,9 +70,8 @@ S_MAX  = 0.99
 K_MIN  = 0.001
 K_MAX  = 5.0
 
-# Coupled validity / identifiability constraints (NO total-variance assumption).
-# Enforced by grid masking + smooth polishing penalty, not as box bounds.
-ENFORCE_SIGMA_STAR_TRUNCATION = True
+# Coupled validity / identifiability constraints.
+ENFORCE_SIGMA_STAR_TRUNCATION = True #check material and methods where this assumption is derived
 ENFORCE_RESOLUTION_FLOOR = True
 CONSTRAINT_REL_TOL       = 1e-6
 CONSTRAINT_PENALTY_SCALE = 1e6
@@ -106,7 +108,6 @@ TOP_GRID_STARTS = 3
 RANDOM_SEED = 120
 
 # Direct user-editable bounds for both QMC grid sampling and local polishing.
-# The grid samples exactly these intervals; there is no centered/focused shrinkage.
 GRID_PARAMETER_BOUNDS = {
     "sigma_star_sq": (0.07, 100.0),
     "m_tail": (1e-5, 0.99),

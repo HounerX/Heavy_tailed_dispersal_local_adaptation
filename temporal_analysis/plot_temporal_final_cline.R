@@ -23,9 +23,8 @@ library(scales)
 # 1. CONFIGURATION
 # -----------------------------------------------------------------------------
 
-INPUT_FILE <- "./temporal_cline_predictions_sigmoidal.csv"
-OUTPUT_PDF <- "./temporal_cline_fit_sigmoidal.pdf"
-OUTPUT_PNG <- "./temporal_cline_fit_R.png"
+INPUT_FILE <- "./temporal_cline_predictions_bezier.csv"
+OUTPUT_PDF <- "../Figures/temporal_cline_fit_bezier.pdf"
 
 # Same displayed western half as the Python figure.
 PLOT_X_MIN <- -250
@@ -284,15 +283,7 @@ ggsave(
   height = 6.7,
   bg = "white"
 )
-ggsave(
-  OUTPUT_PNG,
-  plot = p_temporal,
-  width = 9.0,
-  height = 6.7,
-  dpi = 300,
-  bg = "white"
-)
+
 
 cat("\nFit mode:", fit_modes, "\n")
 cat("Saved temporal cline plot to:", OUTPUT_PDF, "\n")
-cat("Saved temporal cline plot to:", OUTPUT_PNG, "\n")

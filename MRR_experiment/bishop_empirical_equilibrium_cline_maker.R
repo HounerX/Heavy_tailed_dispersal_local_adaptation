@@ -12,7 +12,7 @@ KERNEL_BW_KM <- 0.1           # Fixed smoothing bandwidth h, in km
 
 S_IN <- 0.246
 S_OUT <- 0.372                # Magnitude of negative selection outside
-B <- 137.127
+B <-  134.7 #correct b value obtained from the most recent fit of sigmoidal landscape on the historical landscape
 K <- 0.128
 
 DX <- 0.1
@@ -156,27 +156,3 @@ simulated_data <- data.frame(
 )
 write.csv(simulated_data, file = OUTPUT_CSV, row.names = FALSE)
 cat("Equilibrium after", generation, "generations. Saved", OUTPUT_CSV, "\n")
-
-# Plot the equilibrium cline and sampled phenotype frequencies.
-half <- x >= min(SAMPLE_X) & x <= max(SAMPLE_X)
-q_equilibrium <- p * (2 - p)
-
-plot(
-  simulated_data$x, simulated_data$allele_frequency,
-  type = "n", xlim = range(SAMPLE_X), ylim = c(-0.025, 1.025),
-  xaxs = "i", yaxs = "i", las = 1,
-  xlab = "Position along transect (km)",
-  ylab = "Carbonaria phenotype frequency",
-  main = "Bishop-based equilibrium cline"
-)
-lines(x[half], q_equilibrium[half], col = "#E41A1C", lwd = 2.5)
-points(simulated_data$x, simulated_data$allele_frequency,
-       pch = 21, bg = "grey75", col = "black", cex = 0.65)
-legend(
-  "topleft",
-  legend = c("Equilibrium phenotype frequency",
-             "Binomial sample (historical sample sizes)"),
-  col = c("#E41A1C", "black"), lty = c(1, NA), lwd = c(2.5, NA),
-  pch = c(NA, 21), pt.bg = c(NA, "grey75"), pt.cex = c(NA, 0.8),
-  bty = "n", cex = 0.85
-)

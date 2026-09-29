@@ -9,14 +9,14 @@ library(Matrix)
 # ==============================================================================
 # 0. CONFIGURATION
 # ==============================================================================
-file_sims <- "../sims/dominant_sigmoid/"
+file_sims <- "../sims/additive_step/"
 
 SOLVER_TYPE <- "sss_approx"
 
 # Options: "asym_step", "sigmoid"
-SELECTION_TYPE <- "sigmoid"
+SELECTION_TYPE <- "asym_step"
 KERNEL <- "dexp"
-DOMINANCE_MODE <- "dominant"
+DOMINANCE_MODE <- "additive"
 
 
 fatness_vals  <- c(0.2,0.3)
@@ -26,12 +26,12 @@ fatness_codes <- c("c0.20","c0.30")
 
 
 
-s1 <- 0.1
-s2 <- 0.1
+s1 <- 0.05
+s2 <- 0.05
 
 # Used only when SELECTION_TYPE is "asym_step".
 # Options: "hard_donor" uses the 1/0 approximation shown in the paper, "local_cline" uses the q(x) coupled system shown in the paper
-STEP_DONOR_MODE <- "local_cline"
+STEP_DONOR_MODE <- "hard_donor"
 
 if (!STEP_DONOR_MODE %in% c("hard_donor", "local_cline")) {
   stop("STEP_DONOR_MODE must be either 'hard_donor' or 'local_cline'.")
@@ -45,7 +45,7 @@ SIGMOID_K <- 0.38 #this is based on selection values sin=sout=0.1  with moth lik
 b_seq <- c(0:20)
 profile_bs <- c(6,20)
 
-zoom_in=FALSE
+zoom_in=TRUE
 
 if (!DOMINANCE_MODE %in% c("additive", "dominant")) {
   stop("DOMINANCE_MODE must be either 'additive' or 'dominant'.")
@@ -75,7 +75,7 @@ PLOT_4PANEL_HEIGHT <- 8
 # 1. MATH HELPERS & SSS SOLVER
 # ==============================================================================
 domain_bound <- 250
-dx <- 0.2
+dx <- 0.1
 
 NORMAL_CODE <- "c2"
 NORMAL_CVAL <- 2

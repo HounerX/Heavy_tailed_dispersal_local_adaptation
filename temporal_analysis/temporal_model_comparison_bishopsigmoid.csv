@@ -1,0 +1,4 @@
+model,initial_cline,recent,recent_logLik,k_temporal,AIC,comparison_group,directly_comparable_same_p0,delta_AIC,AIC_weight
+HH,heavy equilibrium,heavy,-54.350576075287734,6,120.70115215057547,Same fitted HEAVY historical cline,True,8.294763051415543,0.015559814763753909
+HD,heavy equilibrium,diffusion,-54.20319454957996,2,112.40638909915992,Same fitted HEAVY historical cline,True,0.0,0.9844401852362462
+DD,diffusion equilibrium,diffusion,-54.36915287997738,2,112.73830575995476,Separate diffusion-initial-cline scenario,False,,

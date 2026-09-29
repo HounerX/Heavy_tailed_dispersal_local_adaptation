@@ -1,901 +1,0 @@
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completed
-Equilibrium reached at generation 1007 (max error = 9.9131e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b1_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=1, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completed
-Equilibrium reached at generation 833 (max error = 9.98509e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b1_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=1, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completedGeneration 2300 completedGeneration 2400 completedGeneration 2500 completedGeneration 2600 completedGeneration 2700 completedGeneration 2800 completedGeneration 2900 completedGeneration 3000 completed
-Equilibrium reached at generation 3069 (max error = 9.9817e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b2_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=2, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1610 (max error = 9.95062e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b2_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=2, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completedGeneration 2300 completedGeneration 2400 completedGeneration 2500 completedGeneration 2600 completedGeneration 2700 completedGeneration 2800 completedGeneration 2900 completedGeneration 3000 completedGeneration 3100 completedGeneration 3200 completedGeneration 3300 completedGeneration 3400 completedGeneration 3500 completedGeneration 3600 completedGeneration 3700 completedGeneration 3800 completedGeneration 3900 completedGeneration 4000 completed
-Equilibrium reached at generation 4091 (max error = 9.99491e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b3_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=3, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completedGeneration 2300 completedGeneration 2400 completedGeneration 2500 completedGeneration 2600 completedGeneration 2700 completedGeneration 2800 completedGeneration 2900 completedGeneration 3000 completedGeneration 3100 completedGeneration 3200 completedGeneration 3300 completedGeneration 3400 completedGeneration 3500 completedGeneration 3600 completedGeneration 3700 completedGeneration 3800 completedGeneration 3900 completedGeneration 4000 completedGeneration 4100 completedGeneration 4200 completedGeneration 4300 completedGeneration 4400 completedGeneration 4500 completedGeneration 4600 completedGeneration 4700 completedGeneration 4800 completedGeneration 4900 completedGeneration 5000 completedGeneration 5100 completedGeneration 5200 completedGeneration 5300 completedGeneration 5400 completedGeneration 5500 completedGeneration 5600 completedGeneration 5700 completedGeneration 5800 completedGeneration 5900 completedGeneration 6000 completedGeneration 6100 completedGeneration 6200 completedGeneration 6300 completedGeneration 6400 completedGeneration 6500 completedGeneration 6600 completedGeneration 6700 completedGeneration 6800 completedGeneration 6900 completedGeneration 7000 completedGeneration 7100 completedGeneration 7200 completedGeneration 7300 completedGeneration 7400 completedGeneration 7500 completedGeneration 7600 completedGeneration 7700 completedGeneration 7800 completedGeneration 7900 completedGeneration 8000 completedGeneration 8100 completedGeneration 8200 completedGeneration 8300 completedGeneration 8400 completedGeneration 8500 completedGeneration 8600 completedGeneration 8700 completedGeneration 8800 completedGeneration 8900 completedGeneration 9000 completedGeneration 9100 completedGeneration 9200 completedGeneration 9300 completedGeneration 9400 completedGeneration 9500 completedGeneration 9600 completed
-Equilibrium reached at generation 9601 (max error = 9.99621e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b3_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=3, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completed
-Equilibrium reached at generation 2256 (max error = 9.94637e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b4_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=4, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completedGeneration 2300 completedGeneration 2400 completedGeneration 2500 completedGeneration 2600 completedGeneration 2700 completedGeneration 2800 completedGeneration 2900 completedGeneration 3000 completedGeneration 3100 completedGeneration 3200 completedGeneration 3300 completedGeneration 3400 completed
-Equilibrium reached at generation 3402 (max error = 9.99173e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b4_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=4, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completed
-Equilibrium reached at generation 1882 (max error = 9.95894e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b5_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=5, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completed
-Equilibrium reached at generation 2266 (max error = 9.97738e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b5_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=5, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1736 (max error = 9.9743e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b6_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=6, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completed
-Equilibrium reached at generation 1933 (max error = 9.94274e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b6_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=6, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1668 (max error = 9.9683e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b7_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=7, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1785 (max error = 9.9404e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b7_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=7, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1636 (max error = 9.99779e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b8_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=8, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1709 (max error = 9.95449e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b8_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=8, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1624 (max error = 9.96872e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b9_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=9, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1669 (max error = 9.94425e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b9_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=9, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1623 (max error = 9.97492e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b10_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=10, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1649 (max error = 9.97533e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b10_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=10, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1630 (max error = 9.92342e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b11_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=11, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1643 (max error = 9.91957e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b11_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=11, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1643 (max error = 9.96378e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b12_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=12, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1645 (max error = 9.95363e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b12_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=12, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1661 (max error = 9.99584e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b13_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=13, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1654 (max error = 9.95884e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b13_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=13, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1684 (max error = 9.94196e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b14_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=14, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1668 (max error = 9.98718e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b14_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=14, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1710 (max error = 9.93641e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b15_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=15, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1687 (max error = 9.96039e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b15_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=15, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1739 (max error = 9.95037e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b16_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=16, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1710 (max error = 9.91799e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b16_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=16, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1771 (max error = 9.96535e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b17_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=17, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1735 (max error = 9.9994e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b17_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=17, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completed
-Equilibrium reached at generation 1806 (max error = 9.9689e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b18_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=18, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1765 (max error = 9.92872e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b18_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=18, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completed
-Equilibrium reached at generation 1844 (max error = 9.95224e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b19_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=19, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1797 (max error = 9.94712e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b19_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=19, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completed
-Equilibrium reached at generation 1884 (max error = 9.98712e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.2_1_b20_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=20, c=0.2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completed
-Equilibrium reached at generation 1832 (max error = 9.96122e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c0.3_1_b20_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=20, c=0.3, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completed
-Equilibrium reached at generation 750 (max error = 9.9895e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b1_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=1, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completed
-Equilibrium reached at generation 1198 (max error = 9.89796e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b2_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=2, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completedGeneration 2300 completedGeneration 2400 completedGeneration 2500 completedGeneration 2600 completedGeneration 2700 completed
-Equilibrium reached at generation 2709 (max error = 9.98898e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b3_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=3, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completedGeneration 2300 completedGeneration 2400 completedGeneration 2500 completedGeneration 2600 completedGeneration 2700 completedGeneration 2800 completedGeneration 2900 completedGeneration 3000 completedGeneration 3100 completedGeneration 3200 completedGeneration 3300 completedGeneration 3400 completedGeneration 3500 completedGeneration 3600 completedGeneration 3700 completedGeneration 3800 completedGeneration 3900 completedGeneration 4000 completedGeneration 4100 completedGeneration 4200 completedGeneration 4300 completedGeneration 4400 completedGeneration 4500 completedGeneration 4600 completedGeneration 4700 completedGeneration 4800 completedGeneration 4900 completedGeneration 5000 completedGeneration 5100 completedGeneration 5200 completedGeneration 5300 completedGeneration 5400 completedGeneration 5500 completedGeneration 5600 completedGeneration 5700 completedGeneration 5800 completedGeneration 5900 completedGeneration 6000 completedGeneration 6100 completedGeneration 6200 completedGeneration 6300 completedGeneration 6400 completedGeneration 6500 completedGeneration 6600 completedGeneration 6700 completedGeneration 6800 completedGeneration 6900 completedGeneration 7000 completedGeneration 7100 completedGeneration 7200 completedGeneration 7300 completedGeneration 7400 completedGeneration 7500 completedGeneration 7600 completedGeneration 7700 completedGeneration 7800 completedGeneration 7900 completedGeneration 8000 completedGeneration 8100 completedGeneration 8200 completedGeneration 8300 completedGeneration 8400 completedGeneration 8500 completedGeneration 8600 completedGeneration 8700 completedGeneration 8800 completedGeneration 8900 completedGeneration 9000 completedGeneration 9100 completedGeneration 9200 completedGeneration 9300 completedGeneration 9400 completedGeneration 9500 completedGeneration 9600 completedGeneration 9700 completedGeneration 9800 completedGeneration 9900 completed
-Equilibrium reached at generation 9952 (max error = 9.99903e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b4_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=4, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completedGeneration 2300 completedGeneration 2400 completedGeneration 2500 completedGeneration 2600 completedGeneration 2700 completedGeneration 2800 completedGeneration 2900 completed
-Equilibrium reached at generation 2984 (max error = 9.97724e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b5_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=5, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completedGeneration 2000 completedGeneration 2100 completedGeneration 2200 completed
-Equilibrium reached at generation 2227 (max error = 9.99696e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b6_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=6, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completedGeneration 1900 completed
-Equilibrium reached at generation 1949 (max error = 9.96161e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b7_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=7, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completed
-Equilibrium reached at generation 1814 (max error = 9.97193e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b8_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=8, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1742 (max error = 9.94082e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b9_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=9, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1702 (max error = 9.99322e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b10_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=10, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1683 (max error = 9.93629e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b11_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=11, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1676 (max error = 9.9603e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b12_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=12, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1678 (max error = 9.9955e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b13_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=13, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completed
-Equilibrium reached at generation 1688 (max error = 9.93116e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b14_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=14, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1702 (max error = 9.99357e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b15_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=15, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1722 (max error = 9.93219e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b16_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=16, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1745 (max error = 9.95575e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b17_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=17, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completed
-Equilibrium reached at generation 1772 (max error = 9.94718e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b18_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=18, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completed
-Equilibrium reached at generation 1802 (max error = 9.97015e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b19_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=19, c=2, s=0.1
-[WARNING] -asym flag is NOT active. Ignoring -s1/-s2. Using -s as a symmetric magnitude.
-[INFO] sigmoid mode: -slope was not provided. Using default slope magnitude 0.019.
-Running sigmoid mode with dexp kernel.
-Patch-allele convention: p is favored in the patch.
-Selection: s1=0.025, s2=-0.025
-sigmoid patch: s(0)≈s1, s(|x|=b)=0, far outside≈s2.
-sigmoid target slope at |x|=b: ds/d|x| = -0.019
-sigmoid internally computed k = 1.52
-Selection update: dominant
-Generation mode: auto; equilibrium tolerance = 1e-09
-Generation 100 completedGeneration 200 completedGeneration 300 completedGeneration 400 completedGeneration 500 completedGeneration 600 completedGeneration 700 completedGeneration 800 completedGeneration 900 completedGeneration 1000 completedGeneration 1100 completedGeneration 1200 completedGeneration 1300 completedGeneration 1400 completedGeneration 1500 completedGeneration 1600 completedGeneration 1700 completedGeneration 1800 completed
-Equilibrium reached at generation 1836 (max error = 9.93079e-10 <= 1e-09).
-
-Simulation completed. Results saved to thecline_dexp_c2_1_b20_sigmoid_s1_0.025_s2_-0.025_cline.csv
-Completed run with boundary=20, c=2, s=0.1
-All simulations completed.

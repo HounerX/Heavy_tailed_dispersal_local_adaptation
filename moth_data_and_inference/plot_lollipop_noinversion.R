@@ -70,7 +70,7 @@ df_fits <- df_fits %>%
     q_alt       = 1 - p_alt_fit,
     q_null      = 1 - p_null_fit,
     q_alt_safe  = pmax(q_alt, 1e-4),
-    q_null_safe = pmax(q_null, 1e-4)
+    q_null_safe =pmax(q_null, 1e-4)
   )
 
 # Sample size/count fallback logic

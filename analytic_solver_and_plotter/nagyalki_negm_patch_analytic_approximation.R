@@ -967,4 +967,3 @@ ggsave(
   device = cairo_pdf
 )
 
-cat("Success.\n")

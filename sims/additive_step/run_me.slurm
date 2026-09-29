@@ -10,7 +10,7 @@
 
 module load gcc
 
-g++ -o3 clinesim_v7.cpp -I Eigen/ -o clinesim_v7
+g++ -O3 ../../src/clinesim_v7.cpp -I ../../src/Eigen/ -o clinesim_v7
 
 
 
@@ -21,5 +21,6 @@ bash run_sim_grid_stretched_exp.sh
 
 
 
+bash run_sim_grid_weibull.sh
 
 

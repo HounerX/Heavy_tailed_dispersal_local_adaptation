@@ -6,7 +6,7 @@
 
 c_values=(0.20 0.30)
 s=0.05
-for b in $(seq 0 1); do
+for b in $(seq 0 20); do
   for c in "${c_values[@]}"; do
 
 
@@ -25,7 +25,7 @@ done
 
 c_values=(2) #(0.3 0.35 0.45 0.5)
 s=0.05
-for b in $(seq 0 1); do
+for b in $(seq 0 20); do
   for c in "${c_values[@]}"; do
 
 

@@ -1,0 +1,3 @@
+model,initial_cline,recent,recent_logLik,k_temporal,AIC,comparison_group,directly_comparable_same_p0,LRT,df,p_value,delta_AIC,AIC_weight
+BD,Bezier,diffusion,-54.283892366429086,2,112.56778473285817,Same Bezier historical cline,True,0.0,4,1.0,0.0,0.9835567428707481
+BH,Bezier,heavy,-54.37515220520777,6,120.75030441041554,Same Bezier historical cline,True,0.0,4,1.0,8.182519677557366,0.016443257129251803
