@@ -16,7 +16,7 @@ sudo apt install g++ libeigen3-dev libcairo2
 Compile the program with:
 
 ```bash
-g++ -O3 -std=c++17 -I Eigen/ clinesim_v7.cpp -o clinesim_v7
+g++ -O3 -std=c++17 -I eigen/ clinesim_v7.cpp -o clinesim_v7
 ```
 ### R requirements
 
@@ -134,7 +134,7 @@ Each R script contains an efficient numerical solver for our SSS model, implemen
 
 #### Figures 2 and A.2
 
-Run `plotting_mainfigure_SSS_2rows_logscale_noinv.R` in the `Numerical_solver_SSS_and_plotting_R` folder.
+Run `plotting_mainfigure_SSS_2rows_logscale_noinv.R` in the `numerical_solver_SSS_and_plotting_R` folder.
 
 **For Figure 2, set:**
 
@@ -162,7 +162,7 @@ USE_ORIGINAL_FY <- TRUE
 
 #### Figures 3, A.3, A.4, A.5, and A.6
 
-Run `SSS_multirespone_mainfigure.R` in the `Numerical_solver_SSS_and_plotting_R` folder.
+Run `SSS_multirespone_mainfigure.R` in the `numerical_solver_SSS_and_plotting_R` folder.
 
 **To produce Figure 3, set:**
 
@@ -282,7 +282,7 @@ This script contains the analytical solution described in the appendix for the t
 
 #### Figure A.8
 
-Run the script `Drift_vs_equilbriumclineplotter.R` in the `Drift_analysis` folder.
+Run the script `Drift_vs_equilbriumclineplotter.R` in the `drift_analysis` folder.
 
 #### Figures A.9 and A.10
 
@@ -357,7 +357,7 @@ PATCH_B_VAL <- 137.1 # This is the fitted value; it is entered manually.
 
 ## Peppered moth temporal inference of the historical cline
 
-Go to the folder named `Temporal analysis`.
+Go to the folder named `temporal analysis`.
 
 ### Figure A.11
 
@@ -411,7 +411,7 @@ OUTPUT_PDF <- "./temporal_cline_fit_sigmoidal.pdf"
 ```
 
 ## MRR experiment simulation
-Go to the folder `MRR_experiment`
+Go to the folder `mRR_experiment`
 
 ### Figure A.16
 
