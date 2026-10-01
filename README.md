@@ -430,4 +430,4 @@ Then run `infer_moth_v7.py` in the same folder; it is already configured with th
 
 **Producing Figure 4**
 
-To numerically solve the IDE in Fourier space and plot Figure 4 , run “fourier_numerical_simulation2.R” in the main folder
+To numerically solve the IDE in Fourier space and plot Figure 4 , run “fourier_numerical_simulation2.R” in the fourier_analysis folder
