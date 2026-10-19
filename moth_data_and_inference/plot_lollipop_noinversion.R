@@ -18,7 +18,7 @@ library(patchwork)
 # -----------------------------------------------------------------------------
 
 INPUT_FILE <- "./carbonaria_early_bishop_linear_sin0.246_sout0.372.csv"
-OUTPUT_PDF <- "../Figures/moth_cline_sigmoid_best.pdf"
+OUTPUT_PDF <- "../figures/moth_cline_sigmoid_best.pdf"
 
 # --- PATCH BOUNDARY (b) ---
 PATCH_B_VAL <- 134.7

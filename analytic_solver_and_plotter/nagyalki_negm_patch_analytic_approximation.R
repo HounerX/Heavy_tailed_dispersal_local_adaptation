@@ -906,7 +906,7 @@ combined_plot <- pA / (pB | pC) +
 print(combined_plot)
 
 out_prefix <- paste0(
-  "../Figures/plot_3panel_",
+  "../figures/plot_3panel_",
   tools::file_path_sans_ext(basename(target_csv_file)),
   "_analytic"
 )
@@ -957,7 +957,7 @@ print(p_tail)
 
 ggsave(
   paste0(
-    "../Figures/plot_exterior_tail_",
+    "../figures/plot_exterior_tail_",
     tools::file_path_sans_ext(basename(target_csv_file)),
     "_analytic.pdf"
   ),

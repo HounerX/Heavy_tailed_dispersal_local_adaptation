@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="432pt"
+   height="354pt"
+   viewBox="0 0 432 354"
+   version="1.1"
+   id="svg160"
+   sodipodi:docname="mainfig1_updated_final.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   inkscape:export-filename="mainfig1_updated_final.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs160" />
+  <sodipodi:namedview
+     id="namedview160"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="pt"
+     inkscape:zoom="1.2170997"
+     inkscape:cx="183.63327"
+     inkscape:cy="223.89291"
+     inkscape:window-width="1512"
+     inkscape:window-height="856"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="panel2-theory-and-validation" />
+  <g
+     id="panel-headers">
+    <circle
+       cx="9.40"
+       cy="11.00"
+       r="6.20"
+       fill="#000000"
+       id="circle1" />
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:8px;font-weight:bold;text-anchor:middle;text-align:center;fill:#FFFFFF"
+       x="9.40"
+       y="13.88"
+       id="text1">1</text>
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:9.5px;font-weight:bold;fill:#000000"
+       x="19.00"
+       y="14.60"
+       id="text2">Problem and spatial setting</text>
+    <circle
+       cx="152.40"
+       cy="11.00"
+       r="6.20"
+       fill="#000000"
+       id="circle2" />
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:8px;font-weight:bold;text-anchor:middle;text-align:center;fill:#FFFFFF"
+       x="152.40"
+       y="13.88"
+       id="text3">2</text>
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:9.5px;font-weight:bold;fill:#000000"
+       x="162.00"
+       y="14.60"
+       id="text4">Theory and validation</text>
+    <circle
+       cx="287.40"
+       cy="11.00"
+       r="6.20"
+       fill="#000000"
+       id="circle4" />
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:8px;font-weight:bold;text-anchor:middle;text-align:center;fill:#FFFFFF"
+       x="287.40"
+       y="13.88"
+       id="text5">3</text>
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:9.5px;font-weight:bold;fill:#000000"
+       x="297.00"
+       y="14.60"
+       id="text6">From theory to inference</text>
+  </g>
+  <g
+     id="panel1-problem-and-spatial-setting">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:8px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:129;display:inline;fill:#000000"
+       x="72"
+       y="31"
+       id="text7"><tspan
+         x="72"
+         y="31"
+         id="tspan98">Dispersal kernel</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:126.27;display:inline;fill:#e02027"
+       x="72"
+       y="40.509998"
+       id="text10"><tspan
+         x="72"
+         y="40.509998"
+         id="tspan101">Continuous dispersal kernel <tspan
+   style="font-style:italic"
+   id="tspan99">f</tspan>(<tspan
+   style="font-style:italic"
+   id="tspan100">y</tspan>),<tspan
+   y="40.509998"
+   id="tspan102"> </tspan></tspan><tspan
+         x="72"
+         y="48.909998"
+         id="tspan103">including heavy-tailed/leptokurtic kernels</tspan></text>
+    <g
+       id="dispersal-kernel-plot">
+      <path
+         d="M 72.00 110.64 L 72.00 53.45"
+         fill="none"
+         stroke="#8C8C8C"
+         stroke-width="0.5"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path10" />
+      <path
+         d="M 8.50 110.64 L 133.78 110.64"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.7"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path11" />
+      <polygon
+         points="136.50,110.64 133.10,112.24 133.10,109.04"
+         fill="#000000"
+         id="polygon11" />
+      <path
+         d="M 22.00 109.67 L 22.33 109.66 L 22.67 109.65 L 23.00 109.63 L 23.33 109.62 L 23.67 109.61 L 24.00 109.59 L 24.33 109.58 L 24.67 109.56 L 25.00 109.55 L 25.33 109.53 L 25.67 109.52 L 26.00 109.50 L 26.33 109.48 L 26.67 109.47 L 27.00 109.45 L 27.33 109.43 L 27.67 109.41 L 28.00 109.40 L 28.33 109.38 L 28.67 109.36 L 29.00 109.34 L 29.33 109.32 L 29.67 109.30 L 30.00 109.28 L 30.33 109.26 L 30.67 109.24 L 31.00 109.22 L 31.33 109.20 L 31.67 109.18 L 32.00 109.15 L 32.33 109.13 L 32.67 109.11 L 33.00 109.08 L 33.33 109.06 L 33.67 109.04 L 34.00 109.01 L 34.33 108.99 L 34.67 108.96 L 35.00 108.93 L 35.33 108.90 L 35.67 108.88 L 36.00 108.85 L 36.33 108.82 L 36.67 108.79 L 37.00 108.76 L 37.33 108.73 L 37.67 108.70 L 38.00 108.67 L 38.33 108.63 L 38.67 108.60 L 39.00 108.56 L 39.33 108.53 L 39.67 108.49 L 40.00 108.46 L 40.33 108.42 L 40.67 108.38 L 41.00 108.34 L 41.33 108.30 L 41.67 108.26 L 42.00 108.22 L 42.33 108.18 L 42.67 108.13 L 43.00 108.09 L 43.33 108.04 L 43.67 107.99 L 44.00 107.94 L 44.33 107.89 L 44.67 107.84 L 45.00 107.79 L 45.33 107.74 L 45.67 107.68 L 46.00 107.63 L 46.33 107.57 L 46.67 107.51 L 47.00 107.45 L 47.33 107.39 L 47.67 107.32 L 48.00 107.26 L 48.33 107.19 L 48.67 107.12 L 49.00 107.05 L 49.33 106.98 L 49.67 106.90 L 50.00 106.83 L 50.33 106.75 L 50.67 106.67 L 51.00 106.58 L 51.33 106.49 L 51.67 106.41 L 52.00 106.31 L 52.33 106.22 L 52.67 106.12 L 53.00 106.02 L 53.33 105.92 L 53.67 105.81 L 54.00 105.70 L 54.33 105.59 L 54.67 105.47 L 55.00 105.35 L 55.33 105.22 L 55.67 105.09 L 56.00 104.96 L 56.33 104.82 L 56.67 104.68 L 57.00 104.53 L 57.33 104.37 L 57.67 104.21 L 58.00 104.05 L 58.33 103.87 L 58.67 103.69 L 59.00 103.51 L 59.33 103.31 L 59.67 103.11 L 60.00 102.90 L 60.33 102.68 L 60.67 102.45 L 61.00 102.21 L 61.33 101.96 L 61.67 101.70 L 62.00 101.43 L 62.33 101.14 L 62.67 100.84 L 63.00 100.52 L 63.33 100.19 L 63.67 99.84 L 64.00 99.47 L 64.33 99.08 L 64.67 98.66 L 65.00 98.22 L 65.33 97.76 L 65.67 97.26 L 66.00 96.74 L 66.33 96.17 L 66.67 95.56 L 67.00 94.91 L 67.33 94.21 L 67.67 93.45 L 68.00 92.62 L 68.33 91.71 L 68.67 90.71 L 69.00 89.60 L 69.33 88.36 L 69.67 86.96 L 70.00 85.36 L 70.33 83.50 L 70.67 81.28 L 71.00 78.53 L 71.33 74.95 L 71.67 69.66 L 72.00 53.45 L 72.33 69.66 L 72.67 74.95 L 73.00 78.53 L 73.33 81.28 L 73.67 83.50 L 74.00 85.36 L 74.33 86.96 L 74.67 88.36 L 75.00 89.60 L 75.33 90.71 L 75.67 91.71 L 76.00 92.62 L 76.33 93.45 L 76.67 94.21 L 77.00 94.91 L 77.33 95.56 L 77.67 96.17 L 78.00 96.74 L 78.33 97.26 L 78.67 97.76 L 79.00 98.22 L 79.33 98.66 L 79.67 99.08 L 80.00 99.47 L 80.33 99.84 L 80.67 100.19 L 81.00 100.52 L 81.33 100.84 L 81.67 101.14 L 82.00 101.43 L 82.33 101.70 L 82.67 101.96 L 83.00 102.21 L 83.33 102.45 L 83.67 102.68 L 84.00 102.90 L 84.33 103.11 L 84.67 103.31 L 85.00 103.51 L 85.33 103.69 L 85.67 103.87 L 86.00 104.05 L 86.33 104.21 L 86.67 104.37 L 87.00 104.53 L 87.33 104.68 L 87.67 104.82 L 88.00 104.96 L 88.33 105.09 L 88.67 105.22 L 89.00 105.35 L 89.33 105.47 L 89.67 105.59 L 90.00 105.70 L 90.33 105.81 L 90.67 105.92 L 91.00 106.02 L 91.33 106.12 L 91.67 106.22 L 92.00 106.31 L 92.33 106.41 L 92.67 106.49 L 93.00 106.58 L 93.33 106.67 L 93.67 106.75 L 94.00 106.83 L 94.33 106.90 L 94.67 106.98 L 95.00 107.05 L 95.33 107.12 L 95.67 107.19 L 96.00 107.26 L 96.33 107.32 L 96.67 107.39 L 97.00 107.45 L 97.33 107.51 L 97.67 107.57 L 98.00 107.63 L 98.33 107.68 L 98.67 107.74 L 99.00 107.79 L 99.33 107.84 L 99.67 107.89 L 100.00 107.94 L 100.33 107.99 L 100.67 108.04 L 101.00 108.09 L 101.33 108.13 L 101.67 108.18 L 102.00 108.22 L 102.33 108.26 L 102.67 108.30 L 103.00 108.34 L 103.33 108.38 L 103.67 108.42 L 104.00 108.46 L 104.33 108.49 L 104.67 108.53 L 105.00 108.56 L 105.33 108.60 L 105.67 108.63 L 106.00 108.67 L 106.33 108.70 L 106.67 108.73 L 107.00 108.76 L 107.33 108.79 L 107.67 108.82 L 108.00 108.85 L 108.33 108.88 L 108.67 108.90 L 109.00 108.93 L 109.33 108.96 L 109.67 108.99 L 110.00 109.01 L 110.33 109.04 L 110.67 109.06 L 111.00 109.08 L 111.33 109.11 L 111.67 109.13 L 112.00 109.15 L 112.33 109.18 L 112.67 109.20 L 113.00 109.22 L 113.33 109.24 L 113.67 109.26 L 114.00 109.28 L 114.33 109.30 L 114.67 109.32 L 115.00 109.34 L 115.33 109.36 L 115.67 109.38 L 116.00 109.40 L 116.33 109.41 L 116.67 109.43 L 117.00 109.45 L 117.33 109.47 L 117.67 109.48 L 118.00 109.50 L 118.33 109.52 L 118.67 109.53 L 119.00 109.55 L 119.33 109.56 L 119.67 109.58 L 120.00 109.59 L 120.33 109.61 L 120.67 109.62 L 121.00 109.63 L 121.33 109.65 L 121.67 109.66 L 122.00 109.67"
+         fill="none"
+         stroke="#E02027"
+         stroke-width="1.1"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="path12" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:middle;text-align:center;fill:#000000"
+         x="72.00"
+         y="118.64"
+         id="text12">0</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:end;text-align:end;fill:#000000"
+         x="136.50"
+         y="118.64"
+         id="text13">Displacement <tspan
+   style="font-style:italic;"
+   id="tspan12">y</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:8px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:129;display:inline;fill:#000000"
+       x="72"
+       y="136.64"
+       id="text14"><tspan
+         x="72"
+         y="136.64"
+         id="tspan104">Spatially continuous habitat</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:7px;text-anchor:middle;text-align:center;fill:#000000"
+       x="26.85"
+       y="146.15"
+       id="text15">Unfavorable</text>
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:middle;text-align:center;fill:#000000"
+       x="72.00"
+       y="146.15"
+       id="text16">Favorable</text>
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:7px;text-anchor:middle;text-align:center;fill:#000000"
+       x="117.15"
+       y="146.15"
+       id="text17">Unfavorable</text>
+    <g
+       id="habitat-illustration">
+      <rect
+         x="7.50"
+         y="149.65"
+         width="38.70"
+         height="46.00"
+         fill="#E3F1FA"
+         id="rect17" />
+      <rect
+         x="7.50"
+         y="195.65"
+         width="38.70"
+         height="8.00"
+         fill="#A9D18E"
+         id="rect18" />
+      <rect
+         x="97.80"
+         y="149.65"
+         width="38.70"
+         height="46.00"
+         fill="#E3F1FA"
+         id="rect19" />
+      <rect
+         x="97.80"
+         y="195.65"
+         width="38.70"
+         height="8.00"
+         fill="#A9D18E"
+         id="rect20" />
+      <rect
+         x="46.20"
+         y="149.65"
+         width="51.60"
+         height="46.00"
+         fill="#ABABAB"
+         id="rect21" />
+      <rect
+         x="46.20"
+         y="195.65"
+         width="51.60"
+         height="8.00"
+         fill="#6E6A5E"
+         id="rect22" />
+      <rect
+         x="16.55"
+         y="184.45"
+         width="2.80"
+         height="11.20"
+         fill="#E2DCCB"
+         stroke="#8F8A7C"
+         stroke-width="0.35"
+         id="rect23" />
+      <circle
+         cx="14.34"
+         cy="183.28"
+         r="4.19"
+         fill="#4C9A3A"
+         id="circle23" />
+      <circle
+         cx="21.56"
+         cy="183.28"
+         r="4.19"
+         fill="#4C9A3A"
+         id="circle24" />
+      <circle
+         cx="17.95"
+         cy="180.37"
+         r="4.95"
+         fill="#4C9A3A"
+         id="circle25" />
+      <rect
+         x="34.35"
+         y="184.45"
+         width="2.80"
+         height="11.20"
+         fill="#E2DCCB"
+         stroke="#8F8A7C"
+         stroke-width="0.35"
+         id="rect25" />
+      <circle
+         cx="32.14"
+         cy="183.28"
+         r="4.19"
+         fill="#4C9A3A"
+         id="circle26" />
+      <circle
+         cx="39.36"
+         cy="183.28"
+         r="4.19"
+         fill="#4C9A3A"
+         id="circle27" />
+      <circle
+         cx="35.75"
+         cy="180.37"
+         r="4.95"
+         fill="#4C9A3A"
+         id="circle28" />
+      <rect
+         x="106.85"
+         y="184.45"
+         width="2.80"
+         height="11.20"
+         fill="#E2DCCB"
+         stroke="#8F8A7C"
+         stroke-width="0.35"
+         id="rect28" />
+      <circle
+         cx="104.64"
+         cy="183.28"
+         r="4.19"
+         fill="#4C9A3A"
+         id="circle29" />
+      <circle
+         cx="111.86"
+         cy="183.28"
+         r="4.19"
+         fill="#4C9A3A"
+         id="circle30" />
+      <circle
+         cx="108.25"
+         cy="180.37"
+         r="4.95"
+         fill="#4C9A3A"
+         id="circle31" />
+      <rect
+         x="124.65"
+         y="184.45"
+         width="2.80"
+         height="11.20"
+         fill="#E2DCCB"
+         stroke="#8F8A7C"
+         stroke-width="0.35"
+         id="rect31" />
+      <circle
+         cx="122.44"
+         cy="183.28"
+         r="4.19"
+         fill="#4C9A3A"
+         id="circle32" />
+      <circle
+         cx="129.66"
+         cy="183.28"
+         r="4.19"
+         fill="#4C9A3A"
+         id="circle33" />
+      <circle
+         cx="126.05"
+         cy="180.37"
+         r="4.95"
+         fill="#4C9A3A"
+         id="circle34" />
+      <rect
+         x="74.24"
+         y="174.37"
+         width="3.14"
+         height="11.70"
+         fill="#3B3B3B"
+         id="rect34" />
+      <circle
+         cx="75.25"
+         cy="172.13"
+         r="1.90"
+         fill="#5C5C5C"
+         id="circle35" />
+      <circle
+         cx="72.90"
+         cy="169.22"
+         r="2.46"
+         fill="#666666"
+         id="circle36" />
+      <circle
+         cx="69.76"
+         cy="166.53"
+         r="2.91"
+         fill="#737373"
+         id="circle37" />
+      <rect
+         x="79.84"
+         y="171.01"
+         width="3.14"
+         height="15.06"
+         fill="#3B3B3B"
+         id="rect37" />
+      <circle
+         cx="80.85"
+         cy="168.77"
+         r="1.90"
+         fill="#5C5C5C"
+         id="circle38" />
+      <circle
+         cx="78.50"
+         cy="165.86"
+         r="2.46"
+         fill="#666666"
+         id="circle39" />
+      <circle
+         cx="75.36"
+         cy="163.17"
+         r="2.91"
+         fill="#737373"
+         id="circle40" />
+      <polygon
+         points="58.56,195.65 58.56,185.57 58.56,181.98 67.52,185.57 67.52,181.98 76.48,185.57 76.48,181.98 85.44,185.57 85.44,195.65"
+         fill="#474747"
+         id="polygon40" />
+      <rect
+         x="61.92"
+         y="188.93"
+         width="2.69"
+         height="2.69"
+         fill="#D9C46A"
+         id="rect40" />
+      <rect
+         x="67.52"
+         y="188.93"
+         width="2.69"
+         height="2.69"
+         fill="#D9C46A"
+         id="rect41" />
+      <rect
+         x="73.12"
+         y="188.93"
+         width="2.69"
+         height="2.69"
+         fill="#D9C46A"
+         id="rect42" />
+      <rect
+         x="78.72"
+         y="188.93"
+         width="2.69"
+         height="2.69"
+         fill="#D9C46A"
+         id="rect43" />
+      <rect
+         x="51.54"
+         y="185.57"
+         width="2.12"
+         height="10.08"
+         fill="#262626"
+         id="rect44" />
+      <circle
+         cx="49.86"
+         cy="184.69"
+         r="3.18"
+         fill="#3A4136"
+         id="circle44" />
+      <circle
+         cx="55.34"
+         cy="184.69"
+         r="3.18"
+         fill="#3A4136"
+         id="circle45" />
+      <circle
+         cx="52.60"
+         cy="182.48"
+         r="3.75"
+         fill="#3A4136"
+         id="circle46" />
+      <rect
+         x="90.34"
+         y="185.57"
+         width="2.12"
+         height="10.08"
+         fill="#262626"
+         id="rect46" />
+      <circle
+         cx="88.66"
+         cy="184.69"
+         r="3.18"
+         fill="#3A4136"
+         id="circle47" />
+      <circle
+         cx="94.14"
+         cy="184.69"
+         r="3.18"
+         fill="#3A4136"
+         id="circle48" />
+      <circle
+         cx="91.40"
+         cy="182.48"
+         r="3.75"
+         fill="#3A4136"
+         id="circle49" />
+    </g>
+    <g
+       id="space-axis">
+      <path
+         d="M 10.22 208.65 L 133.78 208.65"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.7"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path49" />
+      <polygon
+         points="136.50,208.65 133.10,210.25 133.10,207.05"
+         fill="#000000"
+         id="polygon49" />
+      <polygon
+         points="7.50,208.65 10.90,207.05 10.90,210.25"
+         fill="#000000"
+         id="polygon50" />
+      <path
+         d="M 20.40 206.45 L 20.40 210.85"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.6"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path50" />
+      <path
+         d="M 46.20 206.45 L 46.20 210.85"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.6"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path51" />
+      <path
+         d="M 72.00 206.45 L 72.00 210.85"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.6"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path52" />
+      <path
+         d="M 97.80 206.45 L 97.80 210.85"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.6"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path53" />
+      <path
+         d="M 123.60 206.45 L 123.60 210.85"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.6"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path54" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:middle;text-align:center;fill:#000000"
+         x="72.00"
+         y="217.65"
+         id="text54">0</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:end;text-align:end;fill:#000000"
+         x="136.50"
+         y="217.65"
+         id="text55">Space</text>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:8px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:81.96;display:inline;fill:#000000"
+       x="72"
+       y="236.19"
+       id="text56"><tspan
+         x="72"
+         y="236.19"
+         id="tspan105">Locally adapted<tspan
+   y="236.19"
+   id="tspan106"> </tspan></tspan><tspan
+         x="72"
+         y="245.79"
+         id="tspan107">allele-frequency cline</tspan></text>
+    <g
+       id="cline-plot">
+      <path
+         d="M 72.00 337.00 L 72.00 256.55"
+         fill="none"
+         stroke="#8C8C8C"
+         stroke-width="0.5"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path56" />
+      <path
+         d="M 19.50 337.00 L 19.50 253.27"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.7"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path57" />
+      <polygon
+         points="19.50,250.55 21.10,253.95 17.90,253.95"
+         fill="#000000"
+         id="polygon57" />
+      <path
+         d="M 19.50 337.00 L 133.78 337.00"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.7"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path58" />
+      <polygon
+         points="136.50,337.00 133.10,338.60 133.10,335.40"
+         fill="#000000"
+         id="polygon58" />
+      <path
+         d="M 17.50 256.55 L 19.50 256.55"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.6"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path59" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:end;text-align:end;fill:#000000"
+         x="16.50"
+         y="259.05"
+         id="text59">1</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:end;text-align:end;fill:#000000"
+         x="16.50"
+         y="339.50"
+         id="text60">0</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:middle;text-align:center;fill:#000000"
+         x="72.00"
+         y="345.00"
+         id="text61">0</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:end;text-align:end;fill:#000000"
+         x="136.50"
+         y="345.00"
+         id="text62">Space</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:middle;text-align:center;fill:#000000"
+         x="10.00"
+         y="296.77"
+         transform="rotate(-90 10.00 296.77)"
+         id="text63">Allele frequency</text>
+      <path
+         d="M 20.50 337.00 L 20.93 337.00 L 21.36 337.00 L 21.79 337.00 L 22.22 337.00 L 22.65 337.00 L 23.08 337.00 L 23.50 337.00 L 23.93 337.00 L 24.36 337.00 L 24.79 336.99 L 25.22 336.99 L 25.65 336.99 L 26.08 336.99 L 26.51 336.99 L 26.94 336.98 L 27.37 336.98 L 27.80 336.98 L 28.23 336.97 L 28.65 336.97 L 29.08 336.96 L 29.51 336.95 L 29.94 336.94 L 30.37 336.93 L 30.80 336.91 L 31.23 336.90 L 31.66 336.87 L 32.09 336.85 L 32.52 336.82 L 32.95 336.78 L 33.38 336.73 L 33.80 336.68 L 34.23 336.61 L 34.66 336.53 L 35.09 336.43 L 35.52 336.31 L 35.95 336.16 L 36.38 335.99 L 36.81 335.78 L 37.24 335.53 L 37.67 335.23 L 38.10 334.86 L 38.52 334.43 L 38.95 333.91 L 39.38 333.29 L 39.81 332.55 L 40.24 331.68 L 40.67 330.65 L 41.10 329.44 L 41.53 328.03 L 41.96 326.40 L 42.39 324.51 L 42.82 322.37 L 43.25 319.94 L 43.67 317.24 L 44.10 314.26 L 44.53 311.03 L 44.96 307.57 L 45.39 303.92 L 45.82 300.16 L 46.25 296.33 L 46.68 292.51 L 47.11 288.76 L 47.54 285.16 L 47.97 281.75 L 48.40 278.57 L 48.83 275.65 L 49.25 273.01 L 49.68 270.65 L 50.11 268.57 L 50.54 266.75 L 50.97 265.17 L 51.40 263.80 L 51.83 262.64 L 52.26 261.65 L 52.69 260.81 L 53.12 260.10 L 53.55 259.51 L 53.98 259.01 L 54.40 258.59 L 54.83 258.24 L 55.26 257.96 L 55.69 257.71 L 56.12 257.51 L 56.55 257.35 L 56.98 257.21 L 57.41 257.10 L 57.84 257.00 L 58.27 256.92 L 58.70 256.86 L 59.12 256.80 L 59.55 256.76 L 59.98 256.72 L 60.41 256.69 L 60.84 256.67 L 61.27 256.65 L 61.70 256.63 L 62.13 256.61 L 62.56 256.60 L 62.99 256.59 L 63.42 256.59 L 63.85 256.58 L 64.28 256.57 L 64.70 256.57 L 65.13 256.56 L 65.56 256.56 L 65.99 256.56 L 66.42 256.56 L 66.85 256.56 L 67.28 256.55 L 67.71 256.55 L 68.14 256.55 L 68.57 256.55 L 69.00 256.55 L 69.42 256.55 L 69.85 256.55 L 70.28 256.55 L 70.71 256.55 L 71.14 256.55 L 71.57 256.55 L 72.00 256.55 L 72.43 256.55 L 72.86 256.55 L 73.29 256.55 L 73.72 256.55 L 74.15 256.55 L 74.58 256.55 L 75.00 256.55 L 75.43 256.55 L 75.86 256.55 L 76.29 256.55 L 76.72 256.55 L 77.15 256.56 L 77.58 256.56 L 78.01 256.56 L 78.44 256.56 L 78.87 256.56 L 79.30 256.57 L 79.72 256.57 L 80.15 256.58 L 80.58 256.59 L 81.01 256.59 L 81.44 256.60 L 81.87 256.61 L 82.30 256.63 L 82.73 256.65 L 83.16 256.67 L 83.59 256.69 L 84.02 256.72 L 84.45 256.76 L 84.88 256.80 L 85.30 256.86 L 85.73 256.92 L 86.16 257.00 L 86.59 257.10 L 87.02 257.21 L 87.45 257.35 L 87.88 257.51 L 88.31 257.71 L 88.74 257.96 L 89.17 258.24 L 89.60 258.59 L 90.03 259.01 L 90.45 259.51 L 90.88 260.10 L 91.31 260.81 L 91.74 261.65 L 92.17 262.64 L 92.60 263.80 L 93.03 265.17 L 93.46 266.75 L 93.89 268.57 L 94.32 270.65 L 94.75 273.01 L 95.17 275.65 L 95.60 278.57 L 96.03 281.75 L 96.46 285.16 L 96.89 288.76 L 97.32 292.51 L 97.75 296.33 L 98.18 300.16 L 98.61 303.92 L 99.04 307.57 L 99.47 311.03 L 99.90 314.26 L 100.33 317.24 L 100.75 319.94 L 101.18 322.37 L 101.61 324.51 L 102.04 326.40 L 102.47 328.03 L 102.90 329.44 L 103.33 330.65 L 103.76 331.68 L 104.19 332.55 L 104.62 333.29 L 105.05 333.91 L 105.47 334.43 L 105.90 334.86 L 106.33 335.23 L 106.76 335.53 L 107.19 335.78 L 107.62 335.99 L 108.05 336.16 L 108.48 336.31 L 108.91 336.43 L 109.34 336.53 L 109.77 336.61 L 110.20 336.68 L 110.62 336.73 L 111.05 336.78 L 111.48 336.82 L 111.91 336.85 L 112.34 336.87 L 112.77 336.90 L 113.20 336.91 L 113.63 336.93 L 114.06 336.94 L 114.49 336.95 L 114.92 336.96 L 115.35 336.97 L 115.78 336.97 L 116.20 336.98 L 116.63 336.98 L 117.06 336.98 L 117.49 336.99 L 117.92 336.99 L 118.35 336.99 L 118.78 336.99 L 119.21 336.99 L 119.64 337.00 L 120.07 337.00 L 120.50 337.00 L 120.92 337.00 L 121.35 337.00 L 121.78 337.00 L 122.21 337.00 L 122.64 337.00 L 123.07 337.00 L 123.50 337.00"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="1.1"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="path63" />
+    </g>
+    <rect
+       x="3.00"
+       y="21.00"
+       width="138.00"
+       height="330.00"
+       fill="none"
+       stroke="#333333"
+       stroke-width="1.1"
+       id="rect63" />
+  </g>
+  <g
+     id="panel2-theory-and-validation">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:8px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:104.15;display:inline;fill:#000000"
+       x="211"
+       y="31"
+       id="text64"><tspan
+         x="211"
+         y="31"
+         id="tspan108">Continuous-space integro-</tspan><tspan
+         x="211"
+         y="40.599999"
+         id="tspan109">difference equation</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:117.31;display:inline;fill:#000000"
+       x="211"
+       y="50.110001"
+       id="text68"><tspan
+         x="211"
+         y="50.110001"
+         id="tspan110">At migration-selection equilibrium, the<tspan
+   y="50.110001"
+   id="tspan111"> </tspan></tspan><tspan
+         x="211"
+         y="58.527009"
+         id="tspan114">allele-frequency cline <tspan
+   style="font-style:italic"
+   id="tspan112">p</tspan>(<tspan
+   style="font-style:italic"
+   id="tspan113">x</tspan>) satisfies</tspan></text>
+    <g
+       id="ide-equation">
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:9px;font-style:italic;fill:#000000"
+         x="159.69"
+         y="73.05"
+         id="text69">g[p(x)]</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:9px;text-anchor:middle;text-align:center;fill:#000000"
+         x="190.32"
+         y="73.05"
+         id="text70">=</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:15px;fill:#000000"
+         x="195.45"
+         y="75.65"
+         id="text71">∫</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:6px;fill:#000000"
+         x="200.85"
+         y="66.65"
+         id="text72">∞</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:6px;fill:#000000"
+         x="198.05"
+         y="78.45"
+         id="text73">−∞</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:9px;fill:#E02027"
+         x="209.56"
+         y="73.05"
+         id="text78"><tspan
+   style="font-style:italic;"
+   id="tspan73">p</tspan>(<tspan
+   style="font-style:italic;"
+   id="tspan74">x</tspan>−<tspan
+   style="font-style:italic;"
+   id="tspan75">y</tspan>) <tspan
+   style="font-style:italic;"
+   id="tspan76">f</tspan>(<tspan
+   style="font-style:italic;"
+   id="tspan77">y</tspan>) <tspan
+   style="font-style:italic;"
+   id="tspan78">dy</tspan></text>
+      <path
+         d="M 159.19 76.45 Q 159.19 78.85 162.19 78.85 L 169.44 78.85 Q 172.44 78.85 172.44 81.25 Q 172.44 78.85 175.44 78.85 L 182.69 78.85 Q 185.69 78.85 185.69 76.45"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="path78" />
+      <path
+         d="M 209.06 76.45 Q 209.06 78.85 212.06 78.85 L 232.94 78.85 Q 235.94 78.85 235.94 81.25 Q 235.94 78.85 238.94 78.85 L 259.81 78.85 Q 262.81 78.85 262.81 76.45"
+         fill="none"
+         stroke="#E02027"
+         stroke-width="0.8"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="path79" />
+      <text
+         xml:space="preserve"
+         style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:44.47;display:inline;fill:#1f40d0"
+         x="172.44"
+         y="87.5"
+         id="text80"><tspan
+           x="172.44"
+           y="87.5"
+           id="tspan115">Spatial<tspan
+   y="87.5"
+   id="tspan116"> </tspan></tspan><tspan
+           x="172.44"
+           y="95.900003"
+           id="tspan117">selection term</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:52.64;display:inline;fill:#e02027"
+         x="235.94"
+         y="87.5"
+         id="text82"><tspan
+           x="235.94"
+           y="87.5"
+           id="tspan118">Dispersal across<tspan
+   y="87.5"
+   id="tspan119"> </tspan></tspan><tspan
+           x="235.94"
+           y="95.900003"
+           id="tspan120">the habitat</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:8px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:121;display:inline;fill:#000000"
+       x="211"
+       y="116.44"
+       id="text83"><tspan
+         x="211"
+         y="116.44"
+         id="tspan121">SSS approximation</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:116.03;display:inline;fill:#000000"
+       x="211"
+       y="125.95"
+       id="text89"><tspan
+         x="211"
+         y="125.95"
+         id="tspan122">Our approach decomposes the<tspan
+   y="125.95"
+   id="tspan123"> </tspan></tspan><tspan
+         x="211"
+         y="134.34999"
+         id="tspan124">effects of dispersal on the cline into<tspan
+   y="134.34999"
+   id="tspan125"> </tspan></tspan><tspan
+         x="211"
+         y="142.76699"
+         id="tspan129">local core + long-distance input <tspan
+   style="font-style:italic"
+   id="tspan126">M</tspan><tspan
+   style="font-style:italic;font-size:72%;baseline-shift:sub"
+   id="tspan127">L</tspan>(<tspan
+   style="font-style:italic"
+   id="tspan128">x</tspan>)</tspan></text>
+    <g
+       id="sss-diagram">
+      <rect
+         x="190.50"
+         y="148.29"
+         width="81.00"
+         height="38.10"
+         fill="none"
+         stroke="#E02027"
+         stroke-width="0.9"
+         rx="3"
+         ry="3"
+         id="rect89" />
+      <text
+         xml:space="preserve"
+         style="font-size:7px;line-height:1.2;font-family:Arial;text-align:start;text-anchor:start;white-space:pre;inline-size:69.87;display:inline;fill:#000000"
+         x="193.5"
+         y="155.94"
+         id="text96"><tspan
+           x="193.5"
+           y="155.94"
+           id="tspan133"><tspan
+   style="font-style:italic"
+   id="tspan130">M</tspan><tspan
+   style="font-style:italic;font-size:72%;baseline-shift:sub"
+   id="tspan131">L</tspan>(<tspan
+   style="font-style:italic"
+   id="tspan132">x</tspan>): long-distance </tspan><tspan
+           x="193.5"
+           y="164.34"
+           id="tspan134">input shaped by </tspan><tspan
+           x="193.5"
+           y="172.73999"
+           id="tspan135">geography and the tail </tspan><tspan
+           x="193.5"
+           y="181.13999"
+           id="tspan136">of the dispersal kernel</tspan></text>
+      <path
+         d="M 151.50 171.34 L 178.50 171.34"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.6"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path96" />
+      <path
+         d="M 151.50 171.31 L 151.72 171.31 L 151.95 171.30 L 152.18 171.29 L 152.40 171.28 L 152.62 171.27 L 152.85 171.25 L 153.07 171.24 L 153.30 171.22 L 153.53 171.19 L 153.75 171.16 L 153.97 171.13 L 154.20 171.09 L 154.43 171.04 L 154.65 170.99 L 154.88 170.92 L 155.10 170.85 L 155.32 170.77 L 155.55 170.68 L 155.78 170.58 L 156.00 170.46 L 156.22 170.33 L 156.45 170.18 L 156.68 170.01 L 156.90 169.83 L 157.12 169.63 L 157.35 169.40 L 157.57 169.16 L 157.80 168.90 L 158.03 168.61 L 158.25 168.29 L 158.47 167.96 L 158.70 167.60 L 158.93 167.22 L 159.15 166.81 L 159.38 166.38 L 159.60 165.93 L 159.82 165.46 L 160.05 164.98 L 160.28 164.47 L 160.50 163.96 L 160.72 163.43 L 160.95 162.89 L 161.18 162.35 L 161.40 161.81 L 161.62 161.27 L 161.85 160.74 L 162.07 160.22 L 162.30 159.72 L 162.53 159.23 L 162.75 158.78 L 162.97 158.35 L 163.20 157.95 L 163.43 157.59 L 163.65 157.27 L 163.88 156.99 L 164.10 156.76 L 164.32 156.58 L 164.55 156.45 L 164.78 156.37 L 165.00 156.34 L 165.22 156.37 L 165.45 156.45 L 165.68 156.58 L 165.90 156.76 L 166.12 156.99 L 166.35 157.27 L 166.57 157.59 L 166.80 157.95 L 167.03 158.35 L 167.25 158.78 L 167.47 159.23 L 167.70 159.72 L 167.93 160.22 L 168.15 160.74 L 168.38 161.27 L 168.60 161.81 L 168.82 162.35 L 169.05 162.89 L 169.28 163.43 L 169.50 163.96 L 169.72 164.47 L 169.95 164.98 L 170.18 165.46 L 170.40 165.93 L 170.62 166.38 L 170.85 166.81 L 171.07 167.22 L 171.30 167.60 L 171.53 167.96 L 171.75 168.29 L 171.97 168.61 L 172.20 168.90 L 172.43 169.16 L 172.65 169.40 L 172.88 169.63 L 173.10 169.83 L 173.32 170.01 L 173.55 170.18 L 173.78 170.33 L 174.00 170.46 L 174.22 170.58 L 174.45 170.68 L 174.68 170.77 L 174.90 170.85 L 175.12 170.92 L 175.35 170.99 L 175.57 171.04 L 175.80 171.09 L 176.03 171.13 L 176.25 171.16 L 176.47 171.19 L 176.70 171.22 L 176.93 171.24 L 177.15 171.25 L 177.38 171.27 L 177.60 171.28 L 177.82 171.29 L 178.05 171.30 L 178.28 171.31 L 178.50 171.31"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="1.1"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="path97" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:middle;text-align:center;fill:#1F40D0"
+         x="165.00"
+         y="179.34"
+         id="text97">local core</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:11px;font-weight:bold;text-anchor:middle;text-align:center;fill:#000000"
+         x="184.50"
+         y="170.94"
+         id="text98">+</text>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:104.48;display:inline;fill:#000000"
+       x="211"
+       y="195.64"
+       id="text105"><tspan
+         x="211"
+         y="195.64"
+         id="tspan137">This yields a tractable closed<tspan
+   y="195.64"
+   id="tspan138"> </tspan></tspan><tspan
+         x="211"
+         y="204.03999"
+         id="tspan139">local differential equation and<tspan
+   y="204.03999"
+   id="tspan140"> </tspan></tspan><tspan
+         x="211"
+         y="212.43999"
+         id="tspan141">decomposes any dispersal kernel<tspan
+   y="212.43999"
+   id="tspan142"> </tspan></tspan><tspan
+         x="211"
+         y="220.83998"
+         id="tspan144">into <tspan
+   style="font-weight:bold"
+   id="tspan143">statistically interpretable</tspan><tspan
+   y="220.83998"
+   id="tspan145"> </tspan></tspan><tspan
+         x="211"
+         y="229.23998"
+         id="tspan147"><tspan
+   style="font-weight:bold"
+   id="tspan146">terms</tspan> describing the dispersal<tspan
+   y="229.23998"
+   id="tspan148"> </tspan></tspan><tspan
+         x="211"
+         y="237.63997"
+         id="tspan149">process, including tail heaviness</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:8px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:81.5;display:inline;fill:#000000"
+       x="211"
+       y="258.17999"
+       id="text107"><tspan
+         x="211"
+         y="258.17999"
+         id="tspan150">Numerical simulation<tspan
+   y="258.17999"
+   id="tspan151"> </tspan></tspan><tspan
+         x="211"
+         y="267.77999"
+         id="tspan152">and validation</tspan></text>
+    <g
+       id="validation-legend">
+      <path
+         d="M 171.52 275.49 L 182.52 275.49"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="1.8"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         stroke-dasharray="3.2 2.0"
+         id="path107" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;fill:#000000"
+         x="185.52"
+         y="277.79"
+         id="text108">SSS approximation</text>
+      <path
+         d="M 171.52 283.89 L 182.52 283.89"
+         fill="none"
+         stroke="#7D90E6"
+         stroke-width="0.9"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path108" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;fill:#000000"
+         x="185.52"
+         y="286.19"
+         id="text109">Numerical simulation</text>
+    </g>
+    <g
+       id="validation-plot">
+      <path
+         d="M 156.22 312.41 L 265.78 312.41"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.7"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path109" />
+      <polygon
+         points="268.50,312.41 265.10,314.01 265.10,310.81"
+         fill="#000000"
+         id="polygon109" />
+      <polygon
+         points="153.50,312.41 156.90,310.81 156.90,314.01"
+         fill="#000000"
+         id="polygon110" />
+      <path
+         d="M 158.50 312.36 L 158.94 312.36 L 159.38 312.35 L 159.81 312.35 L 160.25 312.34 L 160.69 312.33 L 161.12 312.33 L 161.56 312.32 L 162.00 312.31 L 162.44 312.30 L 162.88 312.30 L 163.31 312.29 L 163.75 312.28 L 164.19 312.26 L 164.62 312.25 L 165.06 312.24 L 165.50 312.22 L 165.94 312.21 L 166.38 312.19 L 166.81 312.18 L 167.25 312.16 L 167.69 312.14 L 168.12 312.12 L 168.56 312.09 L 169.00 312.07 L 169.44 312.04 L 169.88 312.02 L 170.31 311.99 L 170.75 311.95 L 171.19 311.92 L 171.62 311.89 L 172.06 311.85 L 172.50 311.81 L 172.94 311.76 L 173.38 311.72 L 173.81 311.67 L 174.25 311.62 L 174.69 311.56 L 175.12 311.51 L 175.56 311.45 L 176.00 311.38 L 176.44 311.31 L 176.88 311.24 L 177.31 311.17 L 177.75 311.09 L 178.19 311.00 L 178.62 310.91 L 179.06 310.82 L 179.50 310.72 L 179.94 310.62 L 180.38 310.51 L 180.81 310.40 L 181.25 310.28 L 181.69 310.16 L 182.12 310.03 L 182.56 309.89 L 183.00 309.75 L 183.44 309.60 L 183.88 309.45 L 184.31 309.29 L 184.75 309.12 L 185.19 308.95 L 185.62 308.77 L 186.06 308.58 L 186.50 308.39 L 186.94 308.18 L 187.38 307.97 L 187.81 307.76 L 188.25 307.54 L 188.69 307.30 L 189.12 307.07 L 189.56 306.82 L 190.00 306.57 L 190.44 306.31 L 190.88 306.04 L 191.31 305.77 L 191.75 305.49 L 192.19 305.20 L 192.62 304.91 L 193.06 304.61 L 193.50 304.30 L 193.94 303.99 L 194.38 303.67 L 194.81 303.34 L 195.25 303.01 L 195.69 302.68 L 196.12 302.34 L 196.56 302.00 L 197.00 301.65 L 197.44 301.30 L 197.88 300.95 L 198.31 300.59 L 198.75 300.24 L 199.19 299.88 L 199.62 299.53 L 200.06 299.17 L 200.50 298.81 L 200.94 298.46 L 201.38 298.11 L 201.81 297.76 L 202.25 297.42 L 202.69 297.08 L 203.12 296.75 L 203.56 296.42 L 204.00 296.11 L 204.44 295.80 L 204.88 295.50 L 205.31 295.21 L 205.75 294.93 L 206.19 294.67 L 206.62 294.42 L 207.06 294.18 L 207.50 293.96 L 207.94 293.76 L 208.38 293.58 L 208.81 293.41 L 209.25 293.27 L 209.69 293.15 L 210.12 293.06 L 210.56 293.00 L 211.00 292.97 L 211.44 293.00 L 211.88 293.06 L 212.31 293.15 L 212.75 293.27 L 213.19 293.41 L 213.62 293.58 L 214.06 293.76 L 214.50 293.96 L 214.94 294.18 L 215.38 294.42 L 215.81 294.67 L 216.25 294.93 L 216.69 295.21 L 217.12 295.50 L 217.56 295.80 L 218.00 296.11 L 218.44 296.42 L 218.88 296.75 L 219.31 297.08 L 219.75 297.42 L 220.19 297.76 L 220.62 298.11 L 221.06 298.46 L 221.50 298.81 L 221.94 299.17 L 222.38 299.53 L 222.81 299.88 L 223.25 300.24 L 223.69 300.59 L 224.12 300.95 L 224.56 301.30 L 225.00 301.65 L 225.44 302.00 L 225.88 302.34 L 226.31 302.68 L 226.75 303.01 L 227.19 303.34 L 227.62 303.67 L 228.06 303.99 L 228.50 304.30 L 228.94 304.61 L 229.38 304.91 L 229.81 305.20 L 230.25 305.49 L 230.69 305.77 L 231.12 306.04 L 231.56 306.31 L 232.00 306.57 L 232.44 306.82 L 232.88 307.07 L 233.31 307.30 L 233.75 307.54 L 234.19 307.76 L 234.62 307.97 L 235.06 308.18 L 235.50 308.39 L 235.94 308.58 L 236.38 308.77 L 236.81 308.95 L 237.25 309.12 L 237.69 309.29 L 238.12 309.45 L 238.56 309.60 L 239.00 309.75 L 239.44 309.89 L 239.88 310.03 L 240.31 310.16 L 240.75 310.28 L 241.19 310.40 L 241.62 310.51 L 242.06 310.62 L 242.50 310.72 L 242.94 310.82 L 243.38 310.91 L 243.81 311.00 L 244.25 311.09 L 244.69 311.17 L 245.12 311.24 L 245.56 311.31 L 246.00 311.38 L 246.44 311.45 L 246.88 311.51 L 247.31 311.56 L 247.75 311.62 L 248.19 311.67 L 248.62 311.72 L 249.06 311.76 L 249.50 311.81 L 249.94 311.85 L 250.38 311.89 L 250.81 311.92 L 251.25 311.95 L 251.69 311.99 L 252.12 312.02 L 252.56 312.04 L 253.00 312.07 L 253.44 312.09 L 253.88 312.12 L 254.31 312.14 L 254.75 312.16 L 255.19 312.18 L 255.62 312.19 L 256.06 312.21 L 256.50 312.22 L 256.94 312.24 L 257.38 312.25 L 257.81 312.26 L 258.25 312.28 L 258.69 312.29 L 259.12 312.30 L 259.56 312.30 L 260.00 312.31 L 260.44 312.32 L 260.88 312.33 L 261.31 312.33 L 261.75 312.34 L 262.19 312.35 L 262.62 312.35 L 263.06 312.36 L 263.50 312.36"
+         fill="none"
+         stroke="#7D90E6"
+         stroke-width="0.9"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="path110" />
+      <path
+         d="M 158.50 312.36 L 158.94 312.36 L 159.38 312.36 L 159.81 312.35 L 160.25 312.35 L 160.69 312.34 L 161.12 312.33 L 161.56 312.33 L 162.00 312.32 L 162.44 312.31 L 162.88 312.30 L 163.31 312.29 L 163.75 312.28 L 164.19 312.27 L 164.62 312.26 L 165.06 312.25 L 165.50 312.24 L 165.94 312.22 L 166.38 312.21 L 166.81 312.19 L 167.25 312.18 L 167.69 312.16 L 168.12 312.14 L 168.56 312.12 L 169.00 312.09 L 169.44 312.07 L 169.88 312.04 L 170.31 312.02 L 170.75 311.99 L 171.19 311.95 L 171.62 311.92 L 172.06 311.88 L 172.50 311.85 L 172.94 311.81 L 173.38 311.76 L 173.81 311.72 L 174.25 311.67 L 174.69 311.62 L 175.12 311.56 L 175.56 311.51 L 176.00 311.44 L 176.44 311.38 L 176.88 311.31 L 177.31 311.24 L 177.75 311.16 L 178.19 311.08 L 178.62 311.00 L 179.06 310.91 L 179.50 310.81 L 179.94 310.72 L 180.38 310.61 L 180.81 310.50 L 181.25 310.39 L 181.69 310.27 L 182.12 310.14 L 182.56 310.01 L 183.00 309.87 L 183.44 309.73 L 183.88 309.57 L 184.31 309.42 L 184.75 309.25 L 185.19 309.08 L 185.62 308.90 L 186.06 308.72 L 186.50 308.52 L 186.94 308.32 L 187.38 308.11 L 187.81 307.90 L 188.25 307.67 L 188.69 307.44 L 189.12 307.20 L 189.56 306.95 L 190.00 306.69 L 190.44 306.43 L 190.88 306.16 L 191.31 305.88 L 191.75 305.59 L 192.19 305.29 L 192.62 304.99 L 193.06 304.68 L 193.50 304.36 L 193.94 304.03 L 194.38 303.70 L 194.81 303.36 L 195.25 303.01 L 195.69 302.66 L 196.12 302.30 L 196.56 301.93 L 197.00 301.56 L 197.44 301.19 L 197.88 300.81 L 198.31 300.43 L 198.75 300.05 L 199.19 299.66 L 199.62 299.27 L 200.06 298.88 L 200.50 298.49 L 200.94 298.10 L 201.38 297.71 L 201.81 297.32 L 202.25 296.94 L 202.69 296.56 L 203.12 296.19 L 203.56 295.82 L 204.00 295.46 L 204.44 295.10 L 204.88 294.76 L 205.31 294.42 L 205.75 294.10 L 206.19 293.79 L 206.62 293.50 L 207.06 293.22 L 207.50 292.96 L 207.94 292.71 L 208.38 292.49 L 208.81 292.29 L 209.25 292.12 L 209.69 291.97 L 210.12 291.85 L 210.56 291.77 L 211.00 291.73 L 211.44 291.77 L 211.88 291.85 L 212.31 291.97 L 212.75 292.12 L 213.19 292.29 L 213.62 292.49 L 214.06 292.71 L 214.50 292.96 L 214.94 293.22 L 215.38 293.50 L 215.81 293.79 L 216.25 294.10 L 216.69 294.42 L 217.12 294.76 L 217.56 295.10 L 218.00 295.46 L 218.44 295.82 L 218.88 296.19 L 219.31 296.56 L 219.75 296.94 L 220.19 297.32 L 220.62 297.71 L 221.06 298.10 L 221.50 298.49 L 221.94 298.88 L 222.38 299.27 L 222.81 299.66 L 223.25 300.05 L 223.69 300.43 L 224.12 300.81 L 224.56 301.19 L 225.00 301.56 L 225.44 301.93 L 225.88 302.30 L 226.31 302.66 L 226.75 303.01 L 227.19 303.36 L 227.62 303.70 L 228.06 304.03 L 228.50 304.36 L 228.94 304.68 L 229.38 304.99 L 229.81 305.29 L 230.25 305.59 L 230.69 305.88 L 231.12 306.16 L 231.56 306.43 L 232.00 306.69 L 232.44 306.95 L 232.88 307.20 L 233.31 307.44 L 233.75 307.67 L 234.19 307.90 L 234.62 308.11 L 235.06 308.32 L 235.50 308.52 L 235.94 308.72 L 236.38 308.90 L 236.81 309.08 L 237.25 309.25 L 237.69 309.42 L 238.12 309.57 L 238.56 309.73 L 239.00 309.87 L 239.44 310.01 L 239.88 310.14 L 240.31 310.27 L 240.75 310.39 L 241.19 310.50 L 241.62 310.61 L 242.06 310.72 L 242.50 310.81 L 242.94 310.91 L 243.38 311.00 L 243.81 311.08 L 244.25 311.16 L 244.69 311.24 L 245.12 311.31 L 245.56 311.38 L 246.00 311.44 L 246.44 311.51 L 246.88 311.56 L 247.31 311.62 L 247.75 311.67 L 248.19 311.72 L 248.62 311.76 L 249.06 311.81 L 249.50 311.85 L 249.94 311.88 L 250.38 311.92 L 250.81 311.95 L 251.25 311.99 L 251.69 312.02 L 252.12 312.04 L 252.56 312.07 L 253.00 312.09 L 253.44 312.12 L 253.88 312.14 L 254.31 312.16 L 254.75 312.18 L 255.19 312.19 L 255.62 312.21 L 256.06 312.22 L 256.50 312.24 L 256.94 312.25 L 257.38 312.26 L 257.81 312.27 L 258.25 312.28 L 258.69 312.29 L 259.12 312.30 L 259.56 312.31 L 260.00 312.32 L 260.44 312.33 L 260.88 312.33 L 261.31 312.34 L 261.75 312.35 L 262.19 312.35 L 262.62 312.36 L 263.06 312.36 L 263.50 312.36"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="1.8"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         stroke-dasharray="3.2 2.0"
+         id="path111" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:middle;text-align:center;fill:#000000"
+         x="211.00"
+         y="320.41"
+         id="text111">0</text>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:92.02;display:inline;fill:#000000"
+       x="211"
+       y="328.66"
+       id="text113"><tspan
+         x="211"
+         y="328.66"
+         id="tspan153">Using multiple different<tspan
+   y="328.66"
+   id="tspan154"> </tspan></tspan><tspan
+         x="211"
+         y="337.06"
+         id="tspan155">dispersal kernels with varying<tspan
+   y="337.06"
+   id="tspan156"> </tspan></tspan><tspan
+         x="211"
+         y="345.45999"
+         id="tspan157">degrees of tail heaviness</tspan></text>
+    <rect
+       x="146.00"
+       y="21.00"
+       width="130.00"
+       height="80.44"
+       fill="none"
+       stroke="#333333"
+       stroke-width="1.1"
+       id="rect113" />
+    <rect
+       x="146.00"
+       y="106.44"
+       width="130.00"
+       height="136.74"
+       fill="none"
+       stroke="#333333"
+       stroke-width="1.1"
+       id="rect114" />
+    <rect
+       x="146.00"
+       y="248.18"
+       width="130.00"
+       height="102.82"
+       fill="none"
+       stroke="#333333"
+       stroke-width="1.1"
+       id="rect115" />
+  </g>
+  <g
+     id="panel3-from-theory-to-inference">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:8px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:139;display:inline;fill:#000000"
+       x="355"
+       y="31"
+       id="text115"><tspan
+         x="355"
+         y="31"
+         id="tspan158">Inference from stationary cline data</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:106.43;display:inline;fill:#000000"
+       x="355"
+       y="40.509998"
+       id="text118"><tspan
+         x="355"
+         y="40.509998"
+         id="tspan159">Maximum likelihood inference of<tspan
+   y="40.509998"
+   id="tspan160"> </tspan></tspan><tspan
+         x="355"
+         y="48.910001"
+         id="tspan161">the model parameters and<tspan
+   y="48.910001"
+   id="tspan162"> </tspan></tspan><tspan
+         x="355"
+         y="57.310003"
+         id="tspan163">detection of heavy-tailed dispersal</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:8px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:139;display:inline;fill:#000000"
+       x="355"
+       y="68.849998"
+       id="text119"><tspan
+         x="355"
+         y="68.849998"
+         id="tspan164">Inference workflow</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:125;display:inline;fill:#000000"
+       x="355"
+       y="81.860001"
+       id="text120"><tspan
+         x="355"
+         y="81.860001"
+         id="tspan165">Binomial likelihood</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:94.39;display:inline;fill:#000000"
+       x="355"
+       y="90.150002"
+       id="text122"><tspan
+         x="355"
+         y="90.150002"
+         id="tspan166">of phenotype/genotype counts<tspan
+   y="90.150002"
+   id="tspan167"> </tspan></tspan><tspan
+         x="355"
+         y="98.550005"
+         id="tspan168">at each sampling location</tspan></text>
+    <rect
+       x="289.50"
+       y="73.61"
+       width="131.00"
+       height="29.48"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.8"
+       rx="2"
+       ry="2"
+       id="rect122" />
+    <path
+       d="M 355.00 103.09 L 355.00 108.37"
+       fill="none"
+       stroke="#1F40D0"
+       stroke-width="0.9"
+       stroke-linejoin="round"
+       stroke-linecap="butt"
+       id="path122" />
+    <polygon
+       points="355.00,111.09 353.40,107.69 356.60,107.69"
+       fill="#1F40D0"
+       id="polygon122" />
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:125;display:inline;fill:#000000"
+       x="355"
+       y="119.34"
+       id="text123"><tspan
+         x="355"
+         y="119.34"
+         id="tspan169">Maximum likelihood estimation</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:107;display:inline;fill:#000000"
+       x="360"
+       y="131.63"
+       id="text124"><tspan
+         x="360"
+         y="131.63"
+         id="tspan170">Coarse grid search</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:71.01;display:inline;fill:#000000"
+       x="360"
+       y="139.62"
+       id="text126"><tspan
+         x="360"
+         y="139.62"
+         id="tspan171">Find best coarse fitting<tspan
+   y="139.62"
+   id="tspan172"> </tspan></tspan><tspan
+         x="360"
+         y="148.01999"
+         id="tspan173">dispersal parameters</tspan></text>
+    <rect
+       x="303.50"
+       y="123.88"
+       width="113.00"
+       height="28.18"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.7"
+       rx="2"
+       ry="2"
+       id="rect126" />
+    <circle
+       cx="296.50"
+       cy="137.97"
+       r="4.60"
+       fill="#000000"
+       id="circle126" />
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:middle;text-align:center;fill:#FFFFFF"
+       x="296.50"
+       y="140.49"
+       id="text127">1</text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:107;display:inline;fill:#000000"
+       x="360"
+       y="162.81"
+       id="text128"><tspan
+         x="360"
+         y="162.81"
+         id="tspan174">Local refinement</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:93.58;display:inline;fill:#000000"
+       x="360"
+       y="170.8"
+       id="text129"><tspan
+         x="360"
+         y="170.8"
+         id="tspan175">Numerical L-BFGS-B<tspan
+   y="170.8"
+   id="tspan176"> </tspan></tspan><tspan
+         x="360"
+         y="179.2"
+         id="tspan177">optimization to refine estimate</tspan></text>
+    <rect
+       x="303.50"
+       y="155.06"
+       width="113.00"
+       height="28.18"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.7"
+       rx="2"
+       ry="2"
+       id="rect129" />
+    <circle
+       cx="296.50"
+       cy="169.15"
+       r="4.60"
+       fill="#000000"
+       id="circle129" />
+    <text
+       xml:space="preserve"
+       style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:middle;text-align:center;fill:#FFFFFF"
+       x="296.50"
+       y="171.67"
+       id="text130">2</text>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:125;display:inline;fill:#1f40d0"
+       x="355"
+       y="191.49001"
+       id="text131"><tspan
+         x="355"
+         y="191.49001"
+         id="tspan178">best-fit dispersal parameters</tspan></text>
+    <rect
+       x="289.50"
+       y="111.09"
+       width="131.00"
+       height="84.94"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.8"
+       rx="2"
+       ry="2"
+       id="rect131" />
+    <path
+       d="M 355.00 196.03 L 355.00 201.31"
+       fill="none"
+       stroke="#1F40D0"
+       stroke-width="0.9"
+       stroke-linejoin="round"
+       stroke-linecap="butt"
+       id="path131" />
+    <polygon
+       points="355.00,204.03 353.40,200.63 356.60,200.63"
+       fill="#1F40D0"
+       id="polygon131" />
+    <g
+       id="fitted-cline-plot">
+      <path
+         d="M 299.50 286.81 L 299.50 207.75"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.7"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path132" />
+      <polygon
+         points="299.50,205.03 301.10,208.43 297.90,208.43"
+         fill="#000000"
+         id="polygon132" />
+      <path
+         d="M 299.50 286.81 L 419.78 286.81"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.7"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path133" />
+      <polygon
+         points="422.50,286.81 419.10,288.41 419.10,285.21"
+         fill="#000000"
+         id="polygon133" />
+      <path
+         d="M 297.50 215.03 L 299.50 215.03"
+         fill="none"
+         stroke="#000000"
+         stroke-width="0.6"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path134" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:end;text-align:end;fill:#000000"
+         x="296.50"
+         y="217.53"
+         id="text134">1</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;text-anchor:end;text-align:end;fill:#000000"
+         x="296.50"
+         y="289.31"
+         id="text135">0</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:end;text-align:end;fill:#000000"
+         x="422.50"
+         y="295.31"
+         id="text136">Space</text>
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;font-weight:bold;text-anchor:middle;text-align:center;fill:#000000"
+         x="288.50"
+         y="250.92"
+         transform="rotate(-90 288.50 250.92)"
+         id="text137">Allele frequency</text>
+      <path
+         d="M 303.00 285.45 L 303.43 285.36 L 303.87 285.26 L 304.30 285.16 L 304.73 285.05 L 305.17 284.94 L 305.60 284.82 L 306.03 284.70 L 306.47 284.57 L 306.90 284.43 L 307.33 284.28 L 307.77 284.13 L 308.20 283.97 L 308.63 283.80 L 309.07 283.63 L 309.50 283.44 L 309.93 283.25 L 310.37 283.04 L 310.80 282.83 L 311.23 282.61 L 311.67 282.38 L 312.10 282.13 L 312.53 281.88 L 312.97 281.62 L 313.40 281.34 L 313.83 281.05 L 314.27 280.75 L 314.70 280.44 L 315.13 280.12 L 315.57 279.78 L 316.00 279.43 L 316.43 279.07 L 316.87 278.70 L 317.30 278.31 L 317.73 277.90 L 318.17 277.49 L 318.60 277.05 L 319.03 276.61 L 319.47 276.15 L 319.90 275.67 L 320.33 275.18 L 320.77 274.67 L 321.20 274.15 L 321.63 273.62 L 322.07 273.06 L 322.50 272.50 L 322.93 271.91 L 323.37 271.32 L 323.80 270.70 L 324.23 270.07 L 324.67 269.43 L 325.10 268.77 L 325.53 268.09 L 325.97 267.40 L 326.40 266.70 L 326.83 265.98 L 327.27 265.25 L 327.70 264.50 L 328.13 263.74 L 328.57 262.97 L 329.00 262.19 L 329.43 261.39 L 329.87 260.58 L 330.30 259.76 L 330.73 258.93 L 331.17 258.08 L 331.60 257.23 L 332.03 256.37 L 332.47 255.50 L 332.90 254.63 L 333.33 253.75 L 333.77 252.86 L 334.20 251.96 L 334.63 251.06 L 335.07 250.16 L 335.50 249.26 L 335.93 248.35 L 336.37 247.45 L 336.80 246.54 L 337.23 245.63 L 337.67 244.73 L 338.10 243.83 L 338.53 242.93 L 338.97 242.04 L 339.40 241.16 L 339.83 240.28 L 340.27 239.41 L 340.70 238.56 L 341.13 237.71 L 341.57 236.87 L 342.00 236.05 L 342.43 235.24 L 342.87 234.45 L 343.30 233.67 L 343.73 232.91 L 344.17 232.17 L 344.60 231.45 L 345.03 230.74 L 345.47 230.06 L 345.90 229.41 L 346.33 228.77 L 346.77 228.16 L 347.20 227.58 L 347.63 227.02 L 348.07 226.49 L 348.50 225.99 L 348.93 225.51 L 349.37 225.07 L 349.80 224.65 L 350.23 224.27 L 350.67 223.92 L 351.10 223.59 L 351.53 223.31 L 351.97 223.05 L 352.40 222.83 L 352.83 222.64 L 353.27 222.48 L 353.70 222.36 L 354.13 222.28 L 354.57 222.23 L 355.00 222.21 L 355.43 222.23 L 355.87 222.28 L 356.30 222.36 L 356.73 222.48 L 357.17 222.64 L 357.60 222.83 L 358.03 223.05 L 358.47 223.31 L 358.90 223.59 L 359.33 223.92 L 359.77 224.27 L 360.20 224.65 L 360.63 225.07 L 361.07 225.51 L 361.50 225.99 L 361.93 226.49 L 362.37 227.02 L 362.80 227.58 L 363.23 228.16 L 363.67 228.77 L 364.10 229.41 L 364.53 230.06 L 364.97 230.74 L 365.40 231.45 L 365.83 232.17 L 366.27 232.91 L 366.70 233.67 L 367.13 234.45 L 367.57 235.24 L 368.00 236.05 L 368.43 236.87 L 368.87 237.71 L 369.30 238.56 L 369.73 239.41 L 370.17 240.28 L 370.60 241.16 L 371.03 242.04 L 371.47 242.93 L 371.90 243.83 L 372.33 244.73 L 372.77 245.63 L 373.20 246.54 L 373.63 247.45 L 374.07 248.35 L 374.50 249.26 L 374.93 250.16 L 375.37 251.06 L 375.80 251.96 L 376.23 252.86 L 376.67 253.75 L 377.10 254.63 L 377.53 255.50 L 377.97 256.37 L 378.40 257.23 L 378.83 258.08 L 379.27 258.93 L 379.70 259.76 L 380.13 260.58 L 380.57 261.39 L 381.00 262.19 L 381.43 262.97 L 381.87 263.74 L 382.30 264.50 L 382.73 265.25 L 383.17 265.98 L 383.60 266.70 L 384.03 267.40 L 384.47 268.09 L 384.90 268.77 L 385.33 269.43 L 385.77 270.07 L 386.20 270.70 L 386.63 271.32 L 387.07 271.91 L 387.50 272.50 L 387.93 273.06 L 388.37 273.62 L 388.80 274.15 L 389.23 274.67 L 389.67 275.18 L 390.10 275.67 L 390.53 276.15 L 390.97 276.61 L 391.40 277.05 L 391.83 277.49 L 392.27 277.90 L 392.70 278.31 L 393.13 278.70 L 393.57 279.07 L 394.00 279.43 L 394.43 279.78 L 394.87 280.12 L 395.30 280.44 L 395.73 280.75 L 396.17 281.05 L 396.60 281.34 L 397.03 281.62 L 397.47 281.88 L 397.90 282.13 L 398.33 282.38 L 398.77 282.61 L 399.20 282.83 L 399.63 283.04 L 400.07 283.25 L 400.50 283.44 L 400.93 283.63 L 401.37 283.80 L 401.80 283.97 L 402.23 284.13 L 402.67 284.28 L 403.10 284.43 L 403.53 284.57 L 403.97 284.70 L 404.40 284.82 L 404.83 284.94 L 405.27 285.05 L 405.70 285.16 L 406.13 285.26 L 406.57 285.36 L 407.00 285.45"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="1.1"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         id="path137" />
+      <circle
+         cx="309.24"
+         cy="282.84"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle137" />
+      <circle
+         cx="315.78"
+         cy="277.82"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle138" />
+      <circle
+         cx="322.31"
+         cy="270.59"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle139" />
+      <circle
+         cx="328.85"
+         cy="259.23"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle140" />
+      <circle
+         cx="335.39"
+         cy="251.64"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle141" />
+      <circle
+         cx="341.93"
+         cy="233.32"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle142" />
+      <circle
+         cx="348.46"
+         cy="229.62"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle143" />
+      <circle
+         cx="355.00"
+         cy="220.05"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle144" />
+      <circle
+         cx="361.54"
+         cy="230.34"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle145" />
+      <circle
+         cx="368.07"
+         cy="232.60"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle146" />
+      <circle
+         cx="374.61"
+         cy="252.36"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle147" />
+      <circle
+         cx="381.15"
+         cy="259.94"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle148" />
+      <circle
+         cx="387.69"
+         cy="271.31"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle149" />
+      <circle
+         cx="394.22"
+         cy="280.33"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle150" />
+      <circle
+         cx="400.76"
+         cy="283.55"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle151" />
+      <path
+         d="M 380.50 209.03 L 389.50 209.03"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="1.1"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path151" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;fill:#1F40D0"
+         x="392.50"
+         y="211.53"
+         id="text151">Fitted cline</text>
+      <circle
+         cx="385.00"
+         cy="218.03"
+         r="1.70"
+         fill="#FFFFFF"
+         stroke="#1F40D0"
+         stroke-width="0.8"
+         id="circle152" />
+      <text
+         xml:space="preserve"
+         style="font-family:Arial;font-size:7px;fill:#1F40D0"
+         x="392.50"
+         y="220.53"
+         id="text152">Data points</text>
+    </g>
+    <g
+       id="inference-outputs">
+      <path
+         d="M 355.00 288.81 L 355.00 297.31"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="0.9"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path152" />
+      <path
+         d="M 355.00 297.31 L 326.55 306.94"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="0.9"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path153" />
+      <polygon
+         points="323.98,307.81 326.68,305.20 327.71,308.24"
+         fill="#1F40D0"
+         id="polygon153" />
+      <path
+         d="M 355.00 297.31 L 392.84 307.13"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="0.9"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         id="path154" />
+      <polygon
+         points="395.48,307.81 391.78,308.50 392.59,305.41"
+         fill="#1F40D0"
+         id="polygon154" />
+      <rect
+         x="285.50"
+         y="307.81"
+         width="76.95"
+         height="39.19"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="0.9"
+         rx="3"
+         ry="3"
+         id="rect154" />
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:71.95;display:inline;fill:#1f40d0"
+         x="323.98001"
+         y="316.06"
+         id="text154"><tspan
+           x="323.98001"
+           y="316.06"
+           id="tspan179">Likelihood-ratio test</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:68.29;display:inline;fill:#000000"
+         x="323.98001"
+         y="324.04999"
+         id="text157"><tspan
+           x="323.98001"
+           y="324.04999"
+           id="tspan180">for checking the<tspan
+   y="324.04999"
+   id="tspan181"> </tspan></tspan><tspan
+           x="323.98001"
+           y="332.44998"
+           id="tspan182">significance of heavy-</tspan><tspan
+           x="323.98001"
+           y="340.84998"
+           id="tspan183">tailed dispersal</tspan></text>
+      <rect
+         x="366.45"
+         y="307.81"
+         width="58.05"
+         height="39.19"
+         fill="none"
+         stroke="#1F40D0"
+         stroke-width="0.9"
+         rx="3"
+         ry="3"
+         id="rect157" />
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:35.61;display:inline;fill:#1f40d0"
+         x="395.48001"
+         y="320.26001"
+         id="text159"><tspan
+           x="395.48001"
+           y="320.26001"
+           id="tspan184">Parameter<tspan
+   y="320.26001"
+   id="tspan185"> </tspan></tspan><tspan
+           x="395.48001"
+           y="328.66001"
+           id="tspan186">estimation</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:7px;line-height:1.2;font-family:Arial;text-align:center;text-anchor:middle;white-space:pre;inline-size:53.05;display:inline;fill:#000000"
+         x="395.48001"
+         y="336.64999"
+         id="text160"><tspan
+           x="395.48001"
+           y="336.64999"
+           id="tspan187">of dispersal</tspan></text>
+    </g>
+    <rect
+       x="281.00"
+       y="21.00"
+       width="148.00"
+       height="330.00"
+       fill="none"
+       stroke="#333333"
+       stroke-width="1.1"
+       id="rect160" />
+  </g>
+</svg>

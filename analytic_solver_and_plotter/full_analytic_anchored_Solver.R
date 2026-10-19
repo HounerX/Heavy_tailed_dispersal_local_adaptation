@@ -792,11 +792,10 @@ p_tail <- ggplot() +
 
 print(p_tail)
 
-dir.create("Theory_figures", showWarnings = FALSE)
 
 ggsave(
   paste0(
-    "Theory_figures/plot_comparison_exterior_tail_",
+    "figures/plot_comparison_exterior_tail_",
     tools::file_path_sans_ext(basename(target_csv_file)),
     "_analytic.pdf"
   ),

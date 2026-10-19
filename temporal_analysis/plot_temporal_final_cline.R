@@ -24,7 +24,7 @@ library(scales)
 # -----------------------------------------------------------------------------
 
 INPUT_FILE <- "./temporal_cline_predictions_bezier.csv"
-OUTPUT_PDF <- "../Figures/temporal_cline_fit_bezier.pdf"
+OUTPUT_PDF <- "../figures/temporal_cline_fit_bezier.pdf"
 
 # Same displayed western half as the Python figure.
 PLOT_X_MIN <- -250

@@ -45,6 +45,8 @@ SIGMOID_K <- 0.38 #this is based on selection values sin=sout=0.1  with moth lik
 b_seq <- c(0:20)
 profile_bs <- c(6,20)
 
+SHARED_PROFILE_XLIM <- c(-2 * max(profile_bs), 2 * max(profile_bs))
+
 zoom_in=TRUE
 
 if (!DOMINANCE_MODE %in% c("additive", "dominant")) {
@@ -657,7 +659,7 @@ if (is.null(profiles_sim))     profiles_sim     <- data.frame()
 # 4. FOUR-PANEL PLOT
 # ============================================================================== 
 
-out_dir <- "../Figures/"
+out_dir <- "../figures/"  
 if (!dir.exists(out_dir)) dir.create(out_dir, recursive = TRUE)
 
 sss_label <- "SSS approximation (GPD)"
@@ -781,7 +783,7 @@ make_profile_panel <- function(dat, b_val) {
     geom_line(data = d, aes(x = x, y = response, color = fatness_label, linetype = model_label, linewidth = model_label, alpha = model_label, group = curve_id), na.rm = TRUE) + scales_4p +
     scale_y_continuous(limits = c(0, 1), sec.axis = sec_axis(~ . * (S_INNER + S_OUTER) - S_OUTER, name = "Selection coefficient ", breaks = c(-S_OUTER, 0, S_INNER), labels = function(x) sprintf("%.2f", x))) +
     labs(title = paste0("Spatial cline (2b = ", 2 * b_val, ")"), x = "Distance from patch center (x)", y = "Allele frequency") +
-    coord_cartesian(xlim = c(-2 * b_val, 2 * b_val)) + base_theme +
+    coord_cartesian(xlim = SHARED_PROFILE_XLIM) + base_theme +  
     guides(color = "none", linetype = "none", linewidth = "none", alpha = "none") +
     theme(axis.title.y.right = element_text(color = "gray50", size = 10, angle = 90, vjust = 0.5), axis.text.y.right = element_text(color = "gray50", size = 8))
 }
@@ -822,3 +824,5 @@ outfile <- file.path(out_dir, paste0("fig1_4panel_", kernel_tag, "_", sel_tag, "
 print(combined_plot)
 ggsave(outfile, combined_plot, width = PLOT_4PANEL_WIDTH, height = PLOT_4PANEL_HEIGHT, device = cairo_pdf)
 cat(sprintf("\nSaved 4-panel plot to: %s\n", outfile))
+
+

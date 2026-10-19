@@ -223,7 +223,7 @@ print(p)
 
 ggsave(
   
-  "../Figures/MRR_with_historical_estimate.pdf",
+  "../figures/MRR_with_historical_estimate.pdf",
   
   plot = p,
   

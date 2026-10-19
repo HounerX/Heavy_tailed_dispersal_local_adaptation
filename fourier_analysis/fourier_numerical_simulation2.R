@@ -173,7 +173,7 @@
     )
   
   ggsave(
-    "../Figures/cauchyvsgaussian_critical.pdf", p,
+    "../figures/cauchyvsgaussian_critical.pdf", p,
     device = grDevices::cairo_pdf,
     width = 8, height = 6, units = "in"
   )
