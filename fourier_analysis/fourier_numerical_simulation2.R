@@ -98,24 +98,32 @@
     "Cauchy theoretical" = "#E41A1C"
   )
   legend_labels <- expression(
-    "IDE under Gaussian numerical solution",
+    "Gaussian dispersal cline numerical solution",
     Gaussian~theory*":"~2*b^"*" %prop% frac(1, sqrt(2*s)),
-    "IDE under Cauchy numerical solution",
+    "Cauchy dispersal cline numerical solution",
     Cauchy~theory*":"~2*b^"*" %prop% frac(1, s)
   )
   y_margin <- 0.035 * max(numerical_data$patch_size, theory_data$patch_size)
-  
+
+  # Canvas is drawn at 2x its printed size and included in the paper with
+  #   \includegraphics[scale=0.5]{cauchyvsgaussian_critical.pdf}
+  # Every size below is (printed size) x fig_scale, so after the 0.5 scaling:
+  # axis titles 9 pt, legend text 9 pt, tick labels 8 pt. Printed figure is 6.0 x 3.4 in.
+  fig_scale  <- 2
+  fig_width  <- 6   * fig_scale   # inches
+  fig_height <- 3.4 * fig_scale   # inches
+
   p <- ggplot() +
     geom_line(
       data = theory_data,
       aes(s, patch_size, color = label),
-      linewidth = 1.35,
+      linewidth = 0.8 * fig_scale,
       lineend = "butt"
     ) +
     geom_point(
       data = numerical_data,
       aes(s, patch_size, color = label),
-      size = 3.6,
+      size = 1.9 * fig_scale,
       alpha = 0.9
     ) +
     scale_color_manual(
@@ -125,19 +133,19 @@
       name = NULL
     ) +
     guides(color = guide_legend(
-      keywidth = grid::unit(1.3, "lines"),
+      keywidth = grid::unit(1.0, "lines"),
       keyheight = grid::unit(0.7, "lines"),
       override.aes = list(
         shape = c(16, NA, 16, NA),
         linetype = c("blank", "solid", "blank", "solid"),
-        linewidth = c(0, 1.35, 0, 1.35),
-        size = c(3.6, 0, 3.6, 0),
+        linewidth = c(0, 0.8, 0, 0.8) * fig_scale,
+        size = c(1.9, 0, 1.9, 0) * fig_scale,
         alpha = c(0.9, 1, 0.9, 1)
       )
     )) +
     labs(
       x = expression(paste("Selection strength (", italic(s), ")")),
-      y = expression("Scaled critical patch length  " * frac(b^"*"(s), b^"*"(0.2)))
+      y = expression("Scaled critical patch length  " * frac(b^"*" * (s), b^"*" * (0.2)))
     ) +
     coord_cartesian(
       xlim = c(0.03, 0.20),
@@ -159,22 +167,22 @@
     ) +
     theme_classic() +
     theme(
-      axis.line = element_line(color = "black", linewidth = 0.75),
-      axis.ticks = element_line(color = "black", linewidth = 0.6),
-      axis.title = element_text(size = 13, color = "black"),
-      axis.text = element_text(size = 11, color = "black"),
-      legend.position = c(0.98, 0.98),
+      axis.line = element_line(color = "black", linewidth = 0.4 * fig_scale),
+      axis.ticks = element_line(color = "black", linewidth = 0.35 * fig_scale),
+      axis.title = element_text(size = 9 * fig_scale, color = "black"),
+      axis.text = element_text(size = 8 * fig_scale, color = "black"),
+      legend.position = c(1, 0.99),
       legend.justification = c(1, 1),
-      legend.background = element_rect(fill = scales::alpha("white", 0.85), color = NA),
-      legend.margin = margin(2, 4, 2, 4),
+      legend.background = element_blank(),   # transparent: don't fade the curves behind it
+      legend.margin = margin(0, 0, 0, 0),
       legend.spacing.y = grid::unit(0.1, "lines"),
-      legend.text = element_text(size = 8.5),
-      plot.margin = margin(8, 8, 8, 8)
+      legend.text = element_text(size = 9 * fig_scale),   # same as axis titles
+      plot.margin = margin(4 * fig_scale, 8 * fig_scale, 4 * fig_scale, 4 * fig_scale)
     )
-  
+
   ggsave(
     "../figures/cauchyvsgaussian_critical.pdf", p,
     device = grDevices::cairo_pdf,
-    width = 8, height = 6, units = "in"
+    width = fig_width, height = fig_height, units = "in"
   )
   print(p)

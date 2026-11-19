@@ -82,6 +82,17 @@ kernel_density <- pmax(0, (kernel_density + rev(kernel_density)) / 2)
 kernel_mass <- kernel_density * DX
 kernel_mass <- kernel_mass / sum(kernel_mass)
 
+# Moments of the dispersal kernel reported in the paper.
+# The mean is 0 by construction because the kernel is assumed to be symmetric.
+m2 <- sum(kernel_x^2 * kernel_mass)
+m4 <- sum(kernel_x^4 * kernel_mass)
+cat(sprintf("Smoothed kernel:     SD = %.3f km, kurtosis = %.3f\n", sqrt(m2), m4 / m2^2))
+cat(sprintf("Unsmoothed +/-X_i:   SD = %.3f km, kurtosis = %.3f\n",
+            sqrt(mean(lifetime_x^2)), mean(lifetime_x^4) / mean(lifetime_x^2)^2))
+
+
+
+
 # Spatial grid and sigmoidal selection landscape
 # Solve both halves of the patch, with zero frequency at and beyond the ends.
 domain_half_cells <- as.integer(round(DOMAIN_BOUND / DX))
